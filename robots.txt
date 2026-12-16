@@ -1,0 +1,21 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://al-saadi-shop.example.com/sitemap.xml
+
+User-agent: BUbiNG
+User-agent: Genieo
+User-agent: grapeshot
+User-agent: JamesBOT
+User-agent: ltx71 - (http://ltx71.com/)
+User-agent: MJ12bot
+User-agent: SeznamBot
+User-agent: dotbot
+User-agent: CCBot
+User-agent: TinEye-bot
+User-agent: PubMatic Crawler Bot
+User-agent: mappydata
+User-agent: Jooblebot
+User-agent: DomainStatsBot
+User-agent: PubMaticCrawlerBot
+Disallow: /

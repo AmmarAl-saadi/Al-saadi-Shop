@@ -1,0 +1,127 @@
+@import "variables.styl"
+
+
+
+.rd-container {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.rd-container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.rd-checkmark {
+  position: absolute;
+  top: 50%;
+  margin-top: -9px;
+  left: 0;
+  height: 18px;
+  width: 18px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+}
+
+.rd-container:hover input ~ .rd-checkmark {
+  background-color: #ccc;
+}
+
+.rd-container input:checked ~ .rd-checkmark {
+  border-color: primary-color;
+}
+
+.rd-checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.rd-container input:checked ~ .rd-checkmark:after {
+  display: block;
+}
+
+.rd-container .rd-checkmark:after {
+  top: 4px;
+  left: 4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: primary-color;
+}
+
+.rd-attr {
+  padding: 0;
+  margin: 0;
+}
+
+.rd-attr .input-content {
+  padding: 8px 16px;
+  padding-left: 28px; /* Space for the checkmark */
+  font-size: 13px;
+  font-weight: 500; /* Not bold */
+  color: #333;
+  display: block;
+  transition: all 0.2s;
+  background: #fff;
+  position: relative;
+  z-index: 2;
+}
+
+.rd-attr .rd-checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  border-radius: 8px;
+  border: 1.5px solid #E5E7EB;
+  margin: 0;
+  overflow: hidden;
+  transition: all 0.2s;
+  z-index: 1;
+}
+
+.rd-attr:hover .rd-checkmark {
+  border-color: #D1D5DB;
+}
+
+.rd-attr input:checked ~ .rd-checkmark {
+  border-color: primary-color;
+  background: #0A3D9108; /* Hex with 08 alpha for ~3% opacity */
+}
+
+.rd-attr input:checked ~ .input-content {
+  color: primary-color;
+}
+
+/* Small Checkmark Indicator */
+.rd-attr .input-content:before {
+  content: '\2713'; /* Unicode checkmark */
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%) scale(0);
+  font-size: 10px;
+  font-weight: 900;
+  transition: all 0.2s;
+  opacity: 0;
+}
+
+.rd-attr input:checked ~ .input-content:before {
+  transform: translateY(-50%) scale(1);
+  opacity: 1;
+}
+
+/* Hide the old checkmark arrows/indicators */
+.rd-attr .rd-checkmark:before,
+.rd-attr .rd-checkmark:after {
+  display: none !important;
+}

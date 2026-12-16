@@ -1,0 +1,24 @@
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    RewriteEngine On
+
+    # 1. Allow Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # 2. If it's a real file (like an image or JS file), just serve it
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # 3. If it's an API, Admin, or Portal request, send it to Laravel
+    RewriteCond %{REQUEST_URI} ^/(api|admin|portal|storage) [OR]
+    RewriteCond %{REQUEST_URI} ^/index\.php
+    RewriteRule ^ index.php [L]
+
+    # 4. EVERYTHING ELSE goes to Nuxt (index.html)
+    RewriteRule ^ index.html [L]
+</IfModule>
