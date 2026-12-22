@@ -18,7 +18,7 @@
         </div>
         <div class="flex gap-4">
             <a href="{{ route('portal.products') }}" class="px-6 py-3 bg-white border border-gray-200 text-gray-600 text-xs font-black uppercase tracking-widest rounded-xl hover:bg-gray-50 transition-all">Cancel</a>
-            <button type="submit" class="px-6 py-3 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">Save Product</button>
+            <button type="submit" class="px-6 py-3 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">Save Product</button>
         </div>
     </div>
 

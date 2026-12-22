@@ -62,7 +62,7 @@
               <price-format :price="prevPrice" />
             </span>
             <div class="flex items-center gap-2">
-              <span class="font-bold tracking-tight whitespace-nowrap" style="font-size:18.5px; color: #0A3D91;">
+              <span class="font-bold tracking-tight whitespace-nowrap" style="font-size:18.5px; color: #66001F;">
                 <price-format :price="reducedPrice" />
               </span>
               <span class="text-[9.5px] font-black bg-blue-50 text-blue-600 px-1.5 py-0.5 rounded">

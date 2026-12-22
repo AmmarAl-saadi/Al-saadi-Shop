@@ -15,7 +15,7 @@
                         <label class="block text-[10px] font-black text-gray-400 uppercase tracking-widest mb-2">Attribute Title</label>
                         <input type="text" name="title" required placeholder="e.g. Color, Size, RAM" class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 outline-none transition-all text-sm font-semibold">
                     </div>
-                    <button type="submit" class="w-full px-6 py-3 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">
+                    <button type="submit" class="w-full px-6 py-3 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">
                         Create Attribute
                     </button>
                 </form>

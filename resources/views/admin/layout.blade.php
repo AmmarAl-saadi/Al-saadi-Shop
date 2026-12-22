@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DC Tech Admin Portal</title>
+    <title>Al-Saadi Shop Admin Portal</title>
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Inter', sans-serif; font-weight: 300; }
-        .sidebar-link.active { background: #F3F4F6; color: #154992; border-right: 4px solid #154992; }
+        .sidebar-link.active { background: #F8F3E2; color: #66001F; border-right: 4px solid #66001F; }
         .font-black, .font-bold, .font-semibold { font-weight: 500 !important; }
         h1, h2, h3, h4, h5, h6 { font-weight: 600 !important; }
         
         /* Toast Notification Styles */
         .toast-container { position: fixed; top: 20px; right: 20px; z-index: 1000; display: flex; flex-direction: column; gap: 10px; }
         .toast-alert { 
-            background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 16px; 
+            background: white; border: 1px solid #E9E0CE; border-radius: 16px; padding: 16px; 
             box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
             display: flex; align-items: flex-start; gap: 12px; min-width: 300px;
             transform: translateX(120%); transition: transform 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
@@ -25,7 +26,7 @@
     <script src="https://cdn.jsdelivr.net/npm/pusher-js@8.0.1/dist/web/pusher.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/laravel-echo@1.15.3/dist/echo.iife.js"></script>
 </head>
-<body class="bg-[#F9FAFB] text-gray-900">
+<body class="bg-[#FEFCEF] text-gray-900">
 
     <div class="flex min-h-screen">
         
@@ -36,12 +37,10 @@
         <aside id="sidebar" class="fixed inset-y-0 left-0 w-64 bg-white border-r border-gray-200 flex flex-col z-[70] transition-transform duration-300 -translate-x-full lg:translate-x-0 lg:sticky lg:top-0 lg:h-screen">
             <div class="p-6 border-b border-gray-100 flex items-center justify-between">
                 <div class="flex items-center gap-3">
-                    <div class="w-8 h-8 bg-[#154992] rounded flex items-center justify-center">
-                        <span class="text-white font-black text-xs italic">DC</span>
-                    </div>
+                    <img src="{{ asset('images/ammar-logo.png') }}" alt="Al-Saadi Shop" class="w-9 h-9 rounded-full object-cover border-2 border-[#66001F]">
                     <div>
-                        <h1 class="text-sm font-bold tracking-tight leading-none">Admin portal</h1>
-                        <p class="text-[10px] text-gray-400 font-medium mt-0.5">DC Tech Shop</p>
+                        <h1 class="text-sm font-bold tracking-tight leading-none text-[#66001F]">Admin portal</h1>
+                        <p class="text-[10px] text-gray-400 font-medium mt-0.5">Al-Saadi Shop</p>
                     </div>
                 </div>
                 <button onclick="toggleSidebar()" class="lg:hidden text-gray-400 hover:text-gray-600">
@@ -172,7 +171,7 @@
                     <li>
                         <a href="{{ route('portal.chat') }}" class="sidebar-link flex items-center gap-3 px-6 py-2.5 text-sm font-semibold text-gray-500 hover:bg-gray-50 transition-colors {{ request()->routeIs('portal.chat*') ? 'active' : '' }}">
                             <span class="flex-grow">Live Chat</span>
-                            <span id="sidebar-chat-badge" class="{{ $unreadChatCount > 0 ? '' : 'hidden' }} ml-auto bg-[#154992] text-white text-[10px] font-black px-2 py-0.5 rounded-full">
+                            <span id="sidebar-chat-badge" class="{{ $unreadChatCount > 0 ? '' : 'hidden' }} ml-auto bg-[#66001F] text-white text-[10px] font-black px-2 py-0.5 rounded-full">
                                 {{ $unreadChatCount }}
                             </span>
                         </a>
@@ -282,12 +281,12 @@
                     <div class="flex items-center gap-3 pl-4 lg:pl-6 border-l border-gray-100">
                         <div class="text-right hidden sm:block">
                             <div class="text-xs font-bold text-gray-900">{{ $user->name }}</div>
-                            <div class="text-[10px] text-[#154992] font-bold leading-none mt-0.5 uppercase tracking-wider">
+                            <div class="text-[10px] text-[#66001F] font-bold leading-none mt-0.5 uppercase tracking-wider">
                                 {{ $user->roles->first() ? $user->roles->first()->name : 'Staff' }}
                             </div>
                         </div>
                         <div class="relative group">
-                            <button class="w-9 h-9 lg:w-10 lg:h-10 bg-blue-50 rounded-full border border-blue-100 flex items-center justify-center text-[#154992] font-black text-sm hover:bg-blue-100 transition-all">
+                            <button class="w-9 h-9 lg:w-10 lg:h-10 bg-blue-50 rounded-full border border-blue-100 flex items-center justify-center text-[#66001F] font-black text-sm hover:bg-blue-100 transition-all">
                                 {{ substr($user->name, 0, 1) }}
                             </button>
                             

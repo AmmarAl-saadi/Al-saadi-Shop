@@ -61,7 +61,7 @@
 
             <!-- SAVE BUTTON -->
             <div class="flex justify-end">
-                <button type="submit" class="px-10 py-4 bg-[#154992] text-white text-sm font-black uppercase tracking-widest rounded-2xl hover:bg-blue-700 transition-all shadow-xl shadow-blue-200 flex items-center gap-3">
+                <button type="submit" class="px-10 py-4 bg-[#66001F] text-white text-sm font-black uppercase tracking-widest rounded-2xl hover:bg-blue-700 transition-all shadow-xl shadow-blue-200 flex items-center gap-3">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                     Update Banner
                 </button>

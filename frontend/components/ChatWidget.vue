@@ -2,7 +2,7 @@
   <div class="fixed bottom-20 lg:bottom-6 right-4 lg:right-6 z-[9999] font-sans flex flex-col gap-2 items-center">
     <!-- WhatsApp Floating Button -->
     <a 
-      href="https://wa.me/962782683333"
+      href="https://wa.me/962778265676"
       target="_blank"
       class="w-12 h-12 rounded-full bg-[#25D366] shadow-2xl flex items-center justify-center text-white hover:scale-110 transition-all duration-300 group overflow-hidden relative border-none outline-none cursor-pointer"
       aria-label="Chat on WhatsApp"
@@ -15,7 +15,7 @@
     <!-- Floating Button -->
     <button 
       @click="toggleChat"
-      class="w-12 h-12 rounded-full bg-[#0A3D91] shadow-2xl flex items-center justify-center text-white hover:scale-110 transition-all duration-300 group overflow-hidden relative border-none outline-none cursor-pointer"
+      class="w-12 h-12 rounded-full bg-[#66001F] shadow-2xl flex items-center justify-center text-white hover:scale-110 transition-all duration-300 group overflow-hidden relative border-none outline-none cursor-pointer"
       id="chat-toggle-btn"
       aria-label="Toggle support chat"
     >
@@ -42,11 +42,11 @@
       >
         <!-- Header -->
         <div class="bg-white border-b border-slate-100 p-6 flex items-center gap-4 text-slate-800">
-          <div class="w-10 h-10 rounded-full bg-[#0A3D91]/5 flex items-center justify-center border border-[#0A3D91]/10 overflow-hidden">
+          <div class="w-10 h-10 rounded-full bg-[#66001F]/5 flex items-center justify-center border border-[#66001F]/10 overflow-hidden">
              <img src="/favicon.png" alt="Logo" class="w-6 h-6 object-contain" />
           </div>
           <div>
-            <h3 class="font-bold text-lg leading-tight text-[#0A3D91]">Al-Saadi Shop Support</h3>
+            <h3 class="font-bold text-lg leading-tight text-[#66001F]">Al-Saadi Shop Support</h3>
             <p class="text-xs text-slate-500 flex items-center gap-1">
               <span class="w-2 h-2 rounded-full bg-green-500"></span> Online & Ready to help
             </p>
@@ -57,8 +57,8 @@
         <div ref="scrollContainer" class="flex-1 overflow-y-auto p-4 space-y-4 no-scrollbar">
           <!-- Welcome Screen -->
           <div v-if="messages.length === 0" class="py-8 flex flex-col items-center justify-center text-center">
-            <div class="w-20 h-20 bg-[#0A3D91]/10 rounded-full flex items-center justify-center mb-6">
-               <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-[#0A3D91]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <div class="w-20 h-20 bg-[#66001F]/10 rounded-full flex items-center justify-center mb-6">
+               <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-[#66001F]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z" />
                </svg>
             </div>
@@ -77,7 +77,7 @@
             </div>
             
             <!-- User/Admin Bubble -->
-            <div v-else :class="['max-w-[80%] min-w-[60px] rounded-2xl shadow-sm text-[13px] leading-relaxed relative group transition-all overflow-hidden', msg.sender_type === 'guest' ? 'bg-[#0A3D91] text-white rounded-tr-none ml-auto' : 'bg-slate-100 text-slate-800 rounded-tl-none mr-auto']">
+            <div v-else :class="['max-w-[80%] min-w-[60px] rounded-2xl shadow-sm text-[13px] leading-relaxed relative group transition-all overflow-hidden', msg.sender_type === 'guest' ? 'bg-[#66001F] text-white rounded-tr-none ml-auto' : 'bg-slate-100 text-slate-800 rounded-tl-none mr-auto']">
               <!-- Image Attachment -->
               <div v-if="msg.image_path" class="w-full">
                 <img :src="apiBase + 'storage/' + msg.image_path" alt="Attachment" class="w-full h-auto object-cover max-h-64 cursor-pointer hover:opacity-90 transition-opacity" @click="openImage(apiBase + 'storage/' + msg.image_path)" />
@@ -107,8 +107,8 @@
              </button>
           </div>
 
-          <form @submit.prevent="handleSend" class="flex items-center gap-3 bg-slate-50 rounded-2xl p-1.5 border border-slate-100 focus-within:border-[#0A3D91]/30 focus-within:ring-4 focus-within:ring-[#0A3D91]/5 transition-all">
-            <button type="button" @click="$refs.fileInput.click()" aria-label="Attach file or image" class="w-10 h-10 flex items-center justify-center text-slate-400 hover:text-[#0A3D91] transition-colors">
+          <form @submit.prevent="handleSend" class="flex items-center gap-3 bg-slate-50 rounded-2xl p-1.5 border border-slate-100 focus-within:border-[#66001F]/30 focus-within:ring-4 focus-within:ring-[#66001F]/5 transition-all">
+            <button type="button" @click="$refs.fileInput.click()" aria-label="Attach file or image" class="w-10 h-10 flex items-center justify-center text-slate-400 hover:text-[#66001F] transition-colors">
                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </button>
             <input 
@@ -129,7 +129,7 @@
             <button 
               type="submit" 
               aria-label="Send message"
-              class="w-10 h-10 bg-[#0A3D91] text-white rounded-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-all shadow-lg shadow-[#0A3D91]/20 disabled:opacity-50"
+              class="w-10 h-10 bg-[#66001F] text-white rounded-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-all shadow-lg shadow-[#66001F]/20 disabled:opacity-50"
               :disabled="(!newMessage.trim() && !selectedFile) || loading"
             >
               <svg v-if="!loading" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">

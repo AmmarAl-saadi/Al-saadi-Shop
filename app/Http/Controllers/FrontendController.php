@@ -1482,7 +1482,8 @@ class FrontendController extends Controller
                 return $data;
             });
 
-            return response()->json(new Response(null, $commonData));
+            return response()->json(new Response(null, $commonData))
+                ->header('Cache-Control', 'public, max-age=300');
 
 
         } catch (\Exception $e) {

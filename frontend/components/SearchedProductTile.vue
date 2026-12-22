@@ -111,6 +111,6 @@
   const whatsappUrl = computed(() => {
     const title = product.value?.title || 'Product';
     const message = encodeURIComponent(`Hello DC Tech, I would like to inquire about the price for: "${title}".`);
-    return `https://wa.me/962782683333?text=${message}`;
+    return `https://wa.me/962778265676?text=${message}`;
   });
 </script>

@@ -5,7 +5,7 @@
 @section('content')
 <div class="max-w-3xl mx-auto">
     <div class="mb-8">
-        <a href="{{ route('portal.admins_vendors') }}" class="inline-flex items-center gap-2 text-sm font-bold text-gray-400 hover:text-[#154992] transition-colors mb-4 uppercase tracking-widest">
+        <a href="{{ route('portal.admins_vendors') }}" class="inline-flex items-center gap-2 text-sm font-bold text-gray-400 hover:text-[#66001F] transition-colors mb-4 uppercase tracking-widest">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M10 19l-7-7m0 0l7-7m-7 7h18" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             Back to Users
         </a>
@@ -51,7 +51,7 @@
         </div>
 
         <div class="flex items-center justify-end gap-4">
-            <button type="submit" class="px-8 py-3 bg-[#154992] text-white rounded-xl text-sm font-black uppercase tracking-widest hover:bg-[#103a75] transition-all shadow-lg shadow-blue-200">
+            <button type="submit" class="px-8 py-3 bg-[#66001F] text-white rounded-xl text-sm font-black uppercase tracking-widest hover:bg-[#103a75] transition-all shadow-lg shadow-blue-200">
                 Update Account
             </button>
         </div>

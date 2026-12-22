@@ -13,7 +13,7 @@
             </div>
             <div class="flex gap-3">
                 <a href="{{ route('portal.shipping_rules') }}" class="px-5 py-2.5 bg-white border border-gray-200 text-gray-600 text-xs font-black uppercase tracking-widest rounded-xl hover:bg-gray-50 transition-all">Cancel</a>
-                <button type="submit" class="px-5 py-2.5 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all">Save</button>
+                <button type="submit" class="px-5 py-2.5 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all">Save</button>
             </div>
         </div>
 

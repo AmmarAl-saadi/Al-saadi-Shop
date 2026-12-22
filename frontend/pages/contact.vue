@@ -3,7 +3,7 @@
     <div class="max-w-[1800px] mx-auto px-4 py-8">
       
       <!-- Page Header -->
-      <div class="mb-8 border-b-2 border-[#0A3D91] pb-4">
+      <div class="mb-8 border-b-2 border-[#66001F] pb-4">
         <h1 class="text-2xl font-black text-slate-900 uppercase tracking-tight">Contact Us</h1>
         <p class="text-sm text-slate-500 mt-1">Get in touch with Jordan's leading tech and security experts.</p>
       </div>
@@ -14,28 +14,28 @@
         <!-- Left 2 Cols: Form -->
         <div class="lg:col-span-2 space-y-6">
           <div class="bg-slate-50 p-6 border border-slate-100 rounded-lg">
-            <h3 class="text-lg font-bold text-slate-900 mb-4 border-l-4 border-[#0A3D91] pl-3">Send Us a Message</h3>
+            <h3 class="text-lg font-bold text-slate-900 mb-4 border-l-4 border-[#66001F] pl-3">Send Us a Message</h3>
             
             <form @submit.prevent="handleSubmit" class="space-y-4">
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Your Name</label>
-                  <input v-model="form.name" type="text" required class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#0A3D91] text-sm" placeholder="John Doe">
+                  <input v-model="form.name" type="text" required class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#66001F] text-sm" placeholder="John Doe">
                 </div>
                 <div>
                   <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Email Address</label>
-                  <input v-model="form.email" type="email" required class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#0A3D91] text-sm" placeholder="john@example.com">
+                  <input v-model="form.email" type="email" required class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#66001F] text-sm" placeholder="john@example.com">
                 </div>
               </div>
 
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Phone Number</label>
-                  <input v-model="form.phone" type="tel" required class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#0A3D91] text-sm" placeholder="+962 7 XXXX XXXX">
+                  <input v-model="form.phone" type="tel" required class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#66001F] text-sm" placeholder="+962 7 XXXX XXXX">
                 </div>
                 <div>
                   <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Subject</label>
-                  <select v-model="form.subject" class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#0A3D91] text-sm bg-white">
+                  <select v-model="form.subject" class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#66001F] text-sm bg-white">
                     <option value="General Inquiry">General Inquiry</option>
                     <option value="CCTV & Security Consultation">CCTV &amp; Security Consultation</option>
                     <option value="Custom PC Assembly">Custom PC Assembly</option>
@@ -47,10 +47,10 @@
 
               <div>
                 <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Your Message</label>
-                <textarea v-model="form.message" rows="5" required class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#0A3D91] text-sm" placeholder="How can our technical specialists assist you today?"></textarea>
+                <textarea v-model="form.message" rows="5" required class="w-full px-3 py-2 border border-slate-200 rounded focus:outline-none focus:border-[#66001F] text-sm" placeholder="How can our technical specialists assist you today?"></textarea>
               </div>
 
-              <button type="submit" :disabled="sending" class="px-6 py-2.5 bg-[#0A3D91] hover:bg-[#0A3D91]/95 disabled:bg-slate-400 text-white font-bold text-xs uppercase tracking-wider rounded transition-colors">
+              <button type="submit" :disabled="sending" class="px-6 py-2.5 bg-[#66001F] hover:bg-[#66001F]/95 disabled:bg-slate-400 text-white font-bold text-xs uppercase tracking-wider rounded transition-colors">
                 {{ sending ? 'Sending...' : 'Send Message' }}
               </button>
 
@@ -72,12 +72,12 @@
               </p>
               <p class="flex gap-2">
                 <strong class="text-slate-800 flex-shrink-0">Hotline:</strong>
-                <a href="https://wa.me/962782683333" target="_blank" class="lg:hidden text-[#0A3D91] hover:underline font-bold">+962 7 8268 3333</a>
-                <a href="tel:+962782683333" class="hidden lg:inline text-[#0A3D91] hover:underline font-bold">+962 7 8268 3333</a>
+                <a href="https://wa.me/962782683333" target="_blank" class="lg:hidden text-[#66001F] hover:underline font-bold">+962 7 8268 3333</a>
+                <a href="tel:+962782683333" class="hidden lg:inline text-[#66001F] hover:underline font-bold">+962 7 8268 3333</a>
               </p>
               <p class="flex gap-2">
                 <strong class="text-slate-800 flex-shrink-0">Email:</strong>
-                <a href="mailto:ammar.bzns@outlook.com" class="text-[#0A3D91] hover:underline">ammar.bzns@outlook.com</a>
+                <a href="mailto:ammar.bzns@outlook.com" class="text-[#66001F] hover:underline">ammar.bzns@outlook.com</a>
               </p>
             </div>
           </div>

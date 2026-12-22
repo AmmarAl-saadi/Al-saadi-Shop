@@ -48,7 +48,7 @@
                 </div>
                 <div class="flex flex-col gap-4 items-center p-6 border-t border-gray-100 mt-auto">
                   <button 
-                    class="w-full max-w-[180px] px-6 py-3 bg-[#0A3D91] text-white font-bold rounded-lg shadow-lg shadow-blue-900/20 hover:bg-blue-800 transform active:scale-95 transition-all uppercase text-xs tracking-widest"
+                    class="w-full max-w-[180px] px-6 py-3 bg-[#66001F] text-white font-bold rounded-lg shadow-lg shadow-blue-900/20 hover:bg-blue-800 transform active:scale-95 transition-all uppercase text-xs tracking-widest"
                     @click="handleAddToCart(authenticated ? value.product : value)"
                   >
                     Add to Cart

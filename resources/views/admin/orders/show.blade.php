@@ -50,7 +50,7 @@
 </style>
 
 <div class="no-print mb-6 flex items-center justify-between">
-    <a href="{{ route('portal.orders') }}" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-[#154992] font-bold transition-colors uppercase tracking-widest">
+    <a href="{{ route('portal.orders') }}" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-[#66001F] font-bold transition-colors uppercase tracking-widest">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         Back to Orders
     </a>
@@ -80,7 +80,7 @@
                         <option value="2" {{ $order->status == 2 ? 'selected' : '' }}>Shipped</option>
                         <option value="3" {{ $order->status == 3 ? 'selected' : '' }}>Delivered</option>
                     </select>
-                    <button type="submit" class="px-5 py-2 bg-[#154992] hover:bg-[#1a5bb6] text-white text-xs font-black uppercase tracking-widest rounded-xl transition-all shadow-lg shadow-blue-500/20">
+                    <button type="submit" class="px-5 py-2 bg-[#66001F] hover:bg-[#1a5bb6] text-white text-xs font-black uppercase tracking-widest rounded-xl transition-all shadow-lg shadow-blue-500/20">
                         Update Status
                     </button>
                 </form>
@@ -94,7 +94,7 @@
         <!-- Customer Card -->
         <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
             <div class="flex items-center gap-3 mb-6">
-                <div class="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-[#154992]">
+                <div class="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-[#66001F]">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                 </div>
                 <h3 class="text-sm font-black uppercase tracking-widest text-gray-900">Customer</h3>
@@ -203,7 +203,7 @@
                             <td class="px-8 py-4 text-gray-500 font-semibold">{{ $shipName }}</td>
                             <td class="px-8 py-4 text-center font-black text-gray-900">{{ $item->quantity }}</td>
                             <td class="px-8 py-4 text-right font-bold text-gray-900">{{ number_format($item->selling, 2) }} JOD</td>
-                            <td class="px-8 py-4 text-right font-black text-[#154992]">{{ number_format($item->selling * $item->quantity, 2) }} JOD</td>
+                            <td class="px-8 py-4 text-right font-black text-[#66001F]">{{ number_format($item->selling * $item->quantity, 2) }} JOD</td>
                         </tr>
                     @endforeach
                 </tbody>
@@ -229,7 +229,7 @@
             </div>
             <div class="pt-4 border-t border-gray-100 flex justify-between">
                 <span class="text-sm font-black text-gray-900 uppercase tracking-widest">Grand Total</span>
-                <span class="text-xl font-black text-[#154992]">{{ number_format($order->total_amount, 2) }} JOD</span>
+                <span class="text-xl font-black text-[#66001F]">{{ number_format($order->total_amount, 2) }} JOD</span>
             </div>
             
             <div class="no-print pt-4">

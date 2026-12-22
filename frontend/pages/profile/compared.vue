@@ -53,7 +53,7 @@
               <tr>
                 <td class="p-4 font-bold text-gray-600 border-b border-r bg-gray-50/30">Price</td>
                 <td v-for="product in normalizedProducts" :key="product.id" class="p-4 border-b border-r text-center">
-                  <span class="text-lg font-black text-[#0A3D91]">
+                  <span class="text-lg font-black text-[#66001F]">
                     <price-format :price="product.selling" />
                   </span>
                 </td>
@@ -84,7 +84,7 @@
                 <td v-for="product in normalizedProducts" :key="product.id" class="p-6 border-b border-r text-center">
                   <div class="flex flex-col gap-4 items-center">
                     <button 
-                      class="w-full max-w-[180px] px-6 py-3 bg-[#0A3D91] text-white font-bold rounded-lg shadow-lg shadow-blue-900/20 hover:bg-blue-800 transform active:scale-95 transition-all uppercase text-xs tracking-widest"
+                      class="w-full max-w-[180px] px-6 py-3 bg-[#66001F] text-white font-bold rounded-lg shadow-lg shadow-blue-900/20 hover:bg-blue-800 transform active:scale-95 transition-all uppercase text-xs tracking-widest"
                       @click="handleAddToCart(product)"
                     >
                       Add to Cart

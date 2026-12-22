@@ -3,7 +3,7 @@
     <div class="max-w-[1800px] mx-auto px-4 py-8">
       
       <!-- Page Header -->
-      <div class="mb-8 border-b-2 border-[#0A3D91] pb-4">
+      <div class="mb-8 border-b-2 border-[#66001F] pb-4">
         <h1 class="text-2xl font-black text-slate-900 uppercase tracking-tight">About Us</h1>
         <p class="text-sm text-slate-500 mt-1">Learn more about Jordan's premier technology &amp; security solutions store.</p>
       </div>
@@ -14,34 +14,34 @@
         <!-- Left 2 Cols: Main Story -->
         <div class="lg:col-span-2 space-y-6 text-slate-700 text-sm leading-relaxed">
           <p class="text-base text-slate-900 font-semibold">
-            Welcome to <span class="text-[#0A3D91] font-bold">Al-Saadi Shop</span>, your trusted destination for advanced computing hardware, high-end gaming rigs, robust network infrastructure, and state-of-the-art security &amp; surveillance solutions in Jordan.
+            Welcome to <span class="text-[#66001F] font-bold">Al-Saadi Shop</span>, your trusted destination for advanced computing hardware, high-end gaming rigs, robust network infrastructure, and state-of-the-art security &amp; surveillance solutions in Jordan.
           </p>
 
           <p>
             Established with a commitment to excellence, we have grown to become Jordan's leading provider of comprehensive technology services. We cater to tech enthusiasts, professional gamers, home builders, and commercial enterprises. Whether you are building a custom gaming PC, upgrading your business servers, or securing your premises with cutting-edge surveillance systems, we provide bespoke services that meet your unique needs.
           </p>
 
-          <h3 class="text-lg font-bold text-slate-900 border-l-4 border-[#0A3D91] pl-3">Our Core Specialities</h3>
+          <h3 class="text-lg font-bold text-slate-900 border-l-4 border-[#66001F] pl-3">Our Core Specialities</h3>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
             <div class="p-4 bg-slate-50 border border-slate-100 rounded">
-              <h4 class="font-bold text-[#0A3D91] text-xs uppercase mb-1">Surveillance &amp; Security Systems</h4>
+              <h4 class="font-bold text-[#66001F] text-xs uppercase mb-1">Surveillance &amp; Security Systems</h4>
               <p class="text-xs text-slate-600">Advanced CCTV security systems, smart locks, intercoms, and access control solutions tailored for homes and office buildings.</p>
             </div>
             <div class="p-4 bg-slate-50 border border-slate-100 rounded">
-              <h4 class="font-bold text-[#0A3D91] text-xs uppercase mb-1">High-Performance Computing</h4>
+              <h4 class="font-bold text-[#66001F] text-xs uppercase mb-1">High-Performance Computing</h4>
               <p class="text-xs text-slate-600">Custom gaming machines, professional design workstations, heavy-duty processors, and computer accessories sourced from global giants.</p>
             </div>
             <div class="p-4 bg-slate-50 border border-slate-100 rounded">
-              <h4 class="font-bold text-[#0A3D91] text-xs uppercase mb-1">Networking Infrastructure</h4>
+              <h4 class="font-bold text-[#66001F] text-xs uppercase mb-1">Networking Infrastructure</h4>
               <p class="text-xs text-slate-600">Professional setup for secure home and office routers, firewalls, high-bandwidth switches, and complete structural cabling support.</p>
             </div>
             <div class="p-4 bg-slate-50 border border-slate-100 rounded">
-              <h4 class="font-bold text-[#0A3D91] text-xs uppercase mb-1">Smart Office Automation</h4>
+              <h4 class="font-bold text-[#66001F] text-xs uppercase mb-1">Smart Office Automation</h4>
               <p class="text-xs text-slate-600">Integration of smart controls, remote monitoring triggers, automated lighting, and automated safety systems.</p>
             </div>
           </div>
 
-          <h3 class="text-lg font-bold text-slate-900 border-l-4 border-[#0A3D91] pl-3">Our Mission</h3>
+          <h3 class="text-lg font-bold text-slate-900 border-l-4 border-[#66001F] pl-3">Our Mission</h3>
           <p>
             Our mission is simple: to make world-class technology accessible and affordable in Jordan while providing unrivaled technical support and installation services. We don't just sell products; we create seamless, integrated tech environments that bring your digital dreams to life.
           </p>
@@ -80,12 +80,12 @@
               </p>
               <p class="flex gap-2">
                 <strong class="text-slate-800">Phone:</strong>
-                <a href="https://wa.me/962782683333" target="_blank" class="lg:hidden text-[#0A3D91] hover:underline font-bold">+962 7 8268 3333</a>
-                <a href="tel:+962782683333" class="hidden lg:inline text-[#0A3D91] hover:underline font-bold">+962 7 8268 3333</a>
+                <a href="https://wa.me/962782683333" target="_blank" class="lg:hidden text-[#66001F] hover:underline font-bold">+962 7 8268 3333</a>
+                <a href="tel:+962782683333" class="hidden lg:inline text-[#66001F] hover:underline font-bold">+962 7 8268 3333</a>
               </p>
               <p class="flex gap-2">
                 <strong class="text-slate-800">Email:</strong>
-                <a href="mailto:ammar.bzns@outlook.com" class="text-[#0A3D91] hover:underline">ammar.bzns@outlook.com</a>
+                <a href="mailto:ammar.bzns@outlook.com" class="text-[#66001F] hover:underline">ammar.bzns@outlook.com</a>
               </p>
             </div>
           </div>

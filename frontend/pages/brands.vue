@@ -3,7 +3,7 @@
     <div class="max-w-[1800px] mx-auto px-4 py-8">
       
       <!-- Page Header -->
-      <div class="mb-8 border-b-2 border-[#0A3D91] pb-4">
+      <div class="mb-8 border-b-2 border-[#66001F] pb-4">
         <h1 class="text-2xl font-black text-slate-900 uppercase tracking-tight">Our Brands</h1>
         <p class="text-sm text-slate-500 mt-1">Discover the leading technology brands we partner with.</p>
       </div>
@@ -14,10 +14,10 @@
           v-for="brand in brands"
           :key="brand.slug"
           :to="`/${brand.slug}/brand?brand=${brand.id}`"
-          class="brand-card group bg-white border border-gray-200 p-4 flex items-center justify-center h-36 transition-all hover:shadow-xl hover:border-[#0A3D91] relative overflow-hidden"
+          class="brand-card group bg-white border border-gray-200 p-4 flex items-center justify-center h-36 transition-all hover:shadow-xl hover:border-[#66001F] relative overflow-hidden"
         >
           <img :src="getImageURL(brand.image)" :alt="brand.title" class="max-h-full max-w-full object-contain transform scale-125 group-hover:scale-150 transition-transform duration-500 relative z-10">
-          <div class="absolute inset-0 bg-[#0A3D91]/0 group-hover:bg-[#0A3D91]/5 transition-colors"></div>
+          <div class="absolute inset-0 bg-[#66001F]/0 group-hover:bg-[#66001F]/5 transition-colors"></div>
         </nuxt-link>
       </div>
 

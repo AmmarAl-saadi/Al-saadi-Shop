@@ -13,7 +13,7 @@
             Stay tuned for a more powerful and intuitive management experience.
         </p>
         <div class="mt-10">
-            <a href="{{ route('portal.dashboard') }}" class="inline-flex items-center gap-2 px-6 py-3 bg-[#154992] text-white font-bold rounded-xl hover:bg-opacity-90 transition-all shadow-lg shadow-blue-900/10">
+            <a href="{{ route('portal.dashboard') }}" class="inline-flex items-center gap-2 px-6 py-3 bg-[#66001F] text-white font-bold rounded-xl hover:bg-opacity-90 transition-all shadow-lg shadow-blue-900/10">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M10 19l-7-7m0 0l7-7m-7 7h18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                 BACK TO DASHBOARD
             </a>

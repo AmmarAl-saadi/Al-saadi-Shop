@@ -13,7 +13,7 @@
 
 {{-- STATS CARDS --}}
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
-    <a href="{{ route('portal.orders') }}" class="bg-white p-5 rounded-2xl border {{ $statusFilter === 'all' ? 'border-[#154992] ring-2 ring-blue-100' : 'border-gray-100' }} shadow-sm hover:shadow-md transition-all">
+    <a href="{{ route('portal.orders') }}" class="bg-white p-5 rounded-2xl border {{ $statusFilter === 'all' ? 'border-[#66001F] ring-2 ring-blue-100' : 'border-gray-100' }} shadow-sm hover:shadow-md transition-all">
         <div class="text-3xl font-black text-gray-900">{{ $stats['total'] }}</div>
         <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mt-1">All Orders</div>
     </a>
@@ -37,9 +37,9 @@
         <input type="hidden" name="status" value="{{ $statusFilter }}">
         <div class="relative flex-grow min-w-[240px]">
             <svg class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-            <input type="text" name="q" value="{{ request('q') }}" placeholder="Search by Order ID, name, email..." class="w-full pl-10 pr-4 py-2.5 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#154992] transition-all">
+            <input type="text" name="q" value="{{ request('q') }}" placeholder="Search by Order ID, name, email..." class="w-full pl-10 pr-4 py-2.5 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#66001F] transition-all">
         </div>
-        <button type="submit" class="px-5 py-2.5 bg-[#154992] text-white text-sm font-bold rounded-xl hover:bg-blue-800 transition-all">Search</button>
+        <button type="submit" class="px-5 py-2.5 bg-[#66001F] text-white text-sm font-bold rounded-xl hover:bg-blue-800 transition-all">Search</button>
         @if(request('q'))
             <a href="{{ route('portal.orders', ['status' => $statusFilter]) }}" class="px-5 py-2.5 bg-gray-100 text-gray-600 text-sm font-bold rounded-xl hover:bg-gray-200 transition-all">Clear</a>
         @endif
@@ -131,7 +131,7 @@
                     </td>
                     <td class="px-8 py-5 text-right">
                         <div class="flex items-center justify-end gap-2">
-                            <a href="{{ route('portal.orders.show', $order->id) }}" class="px-3 py-1.5 bg-[#154992] text-white text-xs font-bold rounded-lg hover:bg-blue-800 transition-all inline-flex items-center gap-1.5 group">
+                            <a href="{{ route('portal.orders.show', $order->id) }}" class="px-3 py-1.5 bg-[#66001F] text-white text-xs font-bold rounded-lg hover:bg-blue-800 transition-all inline-flex items-center gap-1.5 group">
                                 View Details
                             </a>
                             <form action="{{ route('portal.orders.delete', $order->id) }}" method="POST" onsubmit="return confirm('Are you sure you want to delete this order? This action cannot be undone.')" class="inline">
@@ -205,7 +205,7 @@
                         </td>
                         <td class="px-8 py-5 text-right">
                             <div class="flex items-center justify-end gap-2">
-                                <a href="/portal/orders/${order.id}" class="px-3 py-1.5 bg-[#154992] text-white text-xs font-bold rounded-lg hover:bg-blue-800 transition-all inline-flex items-center gap-1.5 group">
+                                <a href="/portal/orders/${order.id}" class="px-3 py-1.5 bg-[#66001F] text-white text-xs font-bold rounded-lg hover:bg-blue-800 transition-all inline-flex items-center gap-1.5 group">
                                     View Details
                                 </a>
                                 <form action="/portal/orders/delete/${order.id}" method="POST" onsubmit="return confirm('Are you sure you want to delete this order? This action cannot be undone.')" class="inline">

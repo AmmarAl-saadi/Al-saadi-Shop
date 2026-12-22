@@ -3,7 +3,7 @@
     <div class="max-w-[1800px] mx-auto px-4 py-8">
       
       <!-- Page Header -->
-      <div class="mb-8 border-b-2 border-[#0A3D91] pb-4">
+      <div class="mb-8 border-b-2 border-[#66001F] pb-4">
         <h1 class="text-2xl font-black text-slate-900 uppercase tracking-tight">Refund &amp; Return Policy</h1>
         <p class="text-sm text-slate-500 mt-1">Understand the guidelines for returns, exchanges, and refund claims.</p>
       </div>
@@ -16,12 +16,12 @@
           At <strong>Digital Creativity Tech Shop (DC Tech)</strong>, customer satisfaction is our top priority. We want you to be fully satisfied with your computer hardware and security installations. If you are not entirely pleased with a purchase, we are here to assist you through our straightforward Refund and Return Policy.
         </p>
 
-        <h3 class="text-base font-bold text-[#0A3D91] uppercase tracking-wide">1. Return &amp; Exchange Window</h3>
+        <h3 class="text-base font-bold text-[#66001F] uppercase tracking-wide">1. Return &amp; Exchange Window</h3>
         <p>
           You have up to <strong>7 calendar days</strong> from the date of delivery or store purchase to request a return or product exchange for eligible retail hardware.
         </p>
 
-        <h3 class="text-base font-bold text-[#0A3D91] uppercase tracking-wide">2. Return Eligibility Requirements</h3>
+        <h3 class="text-base font-bold text-[#66001F] uppercase tracking-wide">2. Return Eligibility Requirements</h3>
         <p>
           To qualify for a refund or product exchange, items must be in brand-new, resaleable condition:
         </p>
@@ -31,7 +31,7 @@
           <li>You must provide the original purchase invoice or order receipt.</li>
         </ul>
 
-        <h3 class="text-base font-bold text-[#0A3D91] uppercase tracking-wide">3. Return Exclusions</h3>
+        <h3 class="text-base font-bold text-[#66001F] uppercase tracking-wide">3. Return Exclusions</h3>
         <p>
           The following products are strictly non-returnable and non-refundable unless they possess a verified manufacturing defect:
         </p>
@@ -41,7 +41,7 @@
           <li><strong>Surveillance &amp; Cables:</strong> Cut copper/fiber wires or surveillance components that have been physically screwed or installed on premises.</li>
         </ul>
 
-        <h3 class="text-base font-bold text-[#0A3D91] uppercase tracking-wide">4. Technical Inspection Process</h3>
+        <h3 class="text-base font-bold text-[#66001F] uppercase tracking-wide">4. Technical Inspection Process</h3>
         <p>
           Before a refund or exchange is authorized, returned hardware is routed through our technical service lab at the Wasfi Al-Tal store. Our certified service engineers will perform a diagnostic test (taking 24 to 48 hours) to verify:
         </p>
@@ -50,7 +50,7 @@
           <li>Zero physical damage, static burnouts, or over-clocking burns are present on processors, motherboards, or graphics cards.</li>
         </ul>
 
-        <h3 class="text-base font-bold text-[#0A3D91] uppercase tracking-wide">5. Refund Methods</h3>
+        <h3 class="text-base font-bold text-[#66001F] uppercase tracking-wide">5. Refund Methods</h3>
         <p>
           Upon verification and approval of returned goods, refunds are processed as follows:
         </p>

@@ -273,7 +273,7 @@
 .sub-category-tile:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 20px rgba(0,0,0,0.08);
-  border-color: #0A3D91;
+  border-color: #66001F;
 }
 
 .sub-cat-img-wrapper {

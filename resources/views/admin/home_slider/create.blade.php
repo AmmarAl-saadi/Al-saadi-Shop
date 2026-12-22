@@ -60,7 +60,7 @@
             </div>
 
             <div class="flex gap-4">
-                <button type="submit" class="px-10 py-4 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">
+                <button type="submit" class="px-10 py-4 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">
                     Create Slider
                 </button>
                 <a href="{{ route('portal.home_slider') }}" class="px-10 py-4 bg-white border border-gray-200 text-gray-400 text-xs font-black uppercase tracking-widest rounded-xl hover:bg-gray-50 transition-all text-center">

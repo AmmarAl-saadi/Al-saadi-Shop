@@ -429,11 +429,11 @@ const submitConsolidatedQuote = async () => {
 /* Header styling */
 .wizard-header {
   padding: 24px 28px;
-  border-bottom: 1px solid #f1f5f9;
+  border-bottom: 1px solid #F8F3E2;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: linear-gradient(135deg, #0A3D91 0%, #1e40af 100%);
+  background: linear-gradient(135deg, #66001F 0%, #52001A 100%);
   color: #ffffff;
 }
 
@@ -461,7 +461,7 @@ const submitConsolidatedQuote = async () => {
 
 .wizard-header p {
   font-size: 11px;
-  color: #bfdbfe;
+  color: #EAB4C2;
   margin: 4px 0 0 0;
   font-weight: 500;
 }
@@ -514,8 +514,8 @@ const submitConsolidatedQuote = async () => {
 /* Search Bar */
 .wizard-search-bar {
   padding: 16px 28px;
-  background: #f8fafc;
-  border-bottom: 1px solid #e2e8f0;
+  background: #FEFCEF;
+  border-bottom: 1px solid #E9E0CE;
 }
 
 .search-input-wrapper {
@@ -548,7 +548,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .search-input-wrapper input:focus {
-  border-color: #0A3D91;
+  border-color: #66001F;
   box-shadow: 0 0 0 4px rgba(10, 61, 145, 0.1);
 }
 
@@ -621,7 +621,7 @@ const submitConsolidatedQuote = async () => {
   display: flex;
   align-items: center;
   padding: 14px;
-  border: 1.5px solid #e2e8f0;
+  border: 1.5px solid #E9E0CE;
   border-radius: 16px;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   background: #ffffff;
@@ -634,8 +634,8 @@ const submitConsolidatedQuote = async () => {
 }
 
 .item-selected {
-  border-color: #0A3D91 !important;
-  background: #f8fafc;
+  border-color: #66001F !important;
+  background: #FEFCEF;
   box-shadow: 0 4px 12px rgba(10, 61, 145, 0.05);
 }
 
@@ -644,8 +644,8 @@ const submitConsolidatedQuote = async () => {
   height: 60px;
   border-radius: 12px;
   overflow: hidden;
-  background: #f8fafc;
-  border: 1px solid #f1f5f9;
+  background: #FEFCEF;
+  border: 1px solid #F8F3E2;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -684,7 +684,7 @@ const submitConsolidatedQuote = async () => {
 .product-row-price {
   font-size: 14px;
   font-weight: 800;
-  color: #0A3D91;
+  color: #66001F;
 }
 
 /* Actions / Quantity controls */
@@ -695,7 +695,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .add-item-btn {
-  background: #0A3D91;
+  background: #66001F;
   color: #ffffff;
   border: none;
   font-size: 11px;
@@ -709,13 +709,13 @@ const submitConsolidatedQuote = async () => {
 }
 
 .add-item-btn:hover {
-  background: #1e40af;
+  background: #52001A;
   box-shadow: 0 4px 10px rgba(10, 61, 145, 0.2);
 }
 
 .remove-item-btn {
   border: none;
-  background: #f1f5f9;
+  background: #F8F3E2;
   color: #ef4444;
   width: 28px;
   height: 28px;
@@ -758,7 +758,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .qty-btn:hover {
-  background: #f1f5f9;
+  background: #F8F3E2;
   color: #1e293b;
 }
 
@@ -774,7 +774,7 @@ const submitConsolidatedQuote = async () => {
 .wizard-footer {
   padding: 20px 28px 28px 28px;
   background: #ffffff;
-  border-top: 1px solid #f1f5f9;
+  border-top: 1px solid #F8F3E2;
   box-shadow: 0 -8px 25px rgba(0, 0, 0, 0.02);
 }
 
@@ -807,14 +807,14 @@ const submitConsolidatedQuote = async () => {
 .subtotal-price {
   font-size: 22px;
   font-weight: 900;
-  color: #0A3D91;
+  color: #66001F;
   letter-spacing: -0.02em;
 }
 
 .generate-quote-btn {
   width: 100%;
   height: 52px;
-  background: #0A3D91;
+  background: #66001F;
   color: #ffffff;
   border: none;
   border-radius: 14px;
@@ -830,7 +830,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .generate-quote-btn:hover:not(:disabled) {
-  background: #1e40af;
+  background: #52001A;
   box-shadow: 0 10px 25px rgba(10, 61, 145, 0.25);
   transform: translateY(-1px);
 }
@@ -855,7 +855,7 @@ const submitConsolidatedQuote = async () => {
 /* Step 2 Customer Consolidated Form */
 .wizard-preview-card {
   margin: 20px 28px;
-  background: #f8fafc;
+  background: #FEFCEF;
   border: 1.5px dashed #cbd5e1;
   border-radius: 16px;
   padding: 16px;
@@ -908,7 +908,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .preview-grand-total {
-  border-top: 1px solid #e2e8f0;
+  border-top: 1px solid #E9E0CE;
   margin-top: 12px;
   padding-top: 10px;
   display: flex;
@@ -923,7 +923,7 @@ const submitConsolidatedQuote = async () => {
 
 .preview-grand-total strong {
   font-weight: 800;
-  color: #0A3D91;
+  color: #66001F;
   font-size: 15px;
 }
 
@@ -963,7 +963,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .wizard-field input:focus {
-  border-color: #0A3D91;
+  border-color: #66001F;
   box-shadow: 0 0 0 4px rgba(10, 61, 145, 0.1);
 }
 
@@ -1046,8 +1046,8 @@ const submitConsolidatedQuote = async () => {
 
 .success-details-card {
   width: 100%;
-  background: #f8fafc;
-  border: 1px solid #f1f5f9;
+  background: #FEFCEF;
+  border: 1px solid #F8F3E2;
   border-radius: 16px;
   padding: 16px;
   display: flex;
@@ -1074,14 +1074,14 @@ const submitConsolidatedQuote = async () => {
 }
 
 .success-total {
-  color: #0A3D91 !important;
+  color: #66001F !important;
   font-weight: 800 !important;
 }
 
 .done-btn {
   width: 180px;
   height: 46px;
-  background: #0A3D91;
+  background: #66001F;
   color: #ffffff;
   border: none;
   border-radius: 12px;
@@ -1092,7 +1092,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .done-btn:hover {
-  background: #1e40af;
+  background: #52001A;
   box-shadow: 0 6px 15px rgba(10, 61, 145, 0.2);
 }
 
@@ -1133,8 +1133,8 @@ const submitConsolidatedQuote = async () => {
 /* Sidebar Search Container */
 .sidebar-search-container {
   padding: 16px 28px;
-  background: #f8fafc;
-  border-bottom: 1px solid #e2e8f0;
+  background: #FEFCEF;
+  border-bottom: 1px solid #E9E0CE;
   position: relative;
   z-index: 99;
 }
@@ -1169,7 +1169,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .search-input-wrapper input:focus {
-  border-color: #0A3D91;
+  border-color: #66001F;
   box-shadow: 0 0 0 4px rgba(10, 61, 145, 0.1);
 }
 
@@ -1193,7 +1193,7 @@ const submitConsolidatedQuote = async () => {
   left: 28px;
   right: 28px;
   background: #ffffff;
-  border: 1px solid #e2e8f0;
+  border: 1px solid #E9E0CE;
   border-radius: 16px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
   max-height: 280px;
@@ -1236,7 +1236,7 @@ const submitConsolidatedQuote = async () => {
   padding: 12px 16px;
   cursor: pointer;
   transition: all 0.2s ease;
-  border-bottom: 1px solid #f1f5f9;
+  border-bottom: 1px solid #F8F3E2;
 }
 
 .dropdown-result-row:last-child {
@@ -1244,7 +1244,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .dropdown-result-row:hover {
-  background: #f8fafc;
+  background: #FEFCEF;
 }
 
 .result-img-box {
@@ -1252,8 +1252,8 @@ const submitConsolidatedQuote = async () => {
   height: 40px;
   border-radius: 8px;
   overflow: hidden;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
+  background: #FEFCEF;
+  border: 1px solid #E9E0CE;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1286,12 +1286,12 @@ const submitConsolidatedQuote = async () => {
 .result-price {
   font-size: 11px;
   font-weight: 800;
-  color: #0A3D91;
+  color: #66001F;
 }
 
 .result-add-btn {
   background: #e0f2fe;
-  color: #0A3D91;
+  color: #66001F;
   border: none;
   width: 26px;
   height: 26px;
@@ -1305,7 +1305,7 @@ const submitConsolidatedQuote = async () => {
 }
 
 .dropdown-result-row:hover .result-add-btn {
-  background: #0A3D91;
+  background: #66001F;
   color: #ffffff;
 }
 

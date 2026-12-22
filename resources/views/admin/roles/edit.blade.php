@@ -5,7 +5,7 @@
 @section('content')
 <div class="max-w-4xl mx-auto">
     <div class="mb-8">
-        <a href="{{ route('portal.roles_permissions') }}" class="inline-flex items-center gap-2 text-sm font-bold text-gray-400 hover:text-[#154992] transition-colors mb-4 uppercase tracking-widest">
+        <a href="{{ route('portal.roles_permissions') }}" class="inline-flex items-center gap-2 text-sm font-bold text-gray-400 hover:text-[#66001F] transition-colors mb-4 uppercase tracking-widest">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M10 19l-7-7m0 0l7-7m-7 7h18" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             Back to Roles
         </a>
@@ -27,14 +27,14 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     @foreach($permissions as $group => $groupPerms)
                     <div class="space-y-3">
-                        <h4 class="text-[11px] font-black uppercase tracking-tighter text-[#154992] bg-blue-50/50 px-3 py-1 rounded-md inline-block">{{ $group }}</h4>
+                        <h4 class="text-[11px] font-black uppercase tracking-tighter text-[#66001F] bg-blue-50/50 px-3 py-1 rounded-md inline-block">{{ $group }}</h4>
                         <div class="space-y-2">
                             @foreach($groupPerms as $permission)
                             <label class="flex items-center gap-3 cursor-pointer group">
                                 <div class="relative flex items-center">
                                     <input type="checkbox" name="permissions[]" value="{{ $permission->name }}" 
                                         {{ in_array($permission->name, $rolePermissions) ? 'checked' : '' }}
-                                        class="w-5 h-5 rounded-lg border-gray-200 text-[#154992] focus:ring-blue-500/20 transition-all">
+                                        class="w-5 h-5 rounded-lg border-gray-200 text-[#66001F] focus:ring-blue-500/20 transition-all">
                                 </div>
                                 <span class="text-sm font-bold text-gray-600 group-hover:text-gray-900 transition-colors capitalize">{{ str_replace($group . '.', '', $permission->name) }}</span>
                             </label>
@@ -47,7 +47,7 @@
         </div>
 
         <div class="flex items-center justify-end gap-4">
-            <button type="submit" class="px-8 py-3 bg-[#154992] text-white rounded-xl text-sm font-black uppercase tracking-widest hover:bg-[#103a75] transition-all shadow-lg shadow-blue-200">
+            <button type="submit" class="px-8 py-3 bg-[#66001F] text-white rounded-xl text-sm font-black uppercase tracking-widest hover:bg-[#103a75] transition-all shadow-lg shadow-blue-200">
                 Update Role
             </button>
         </div>

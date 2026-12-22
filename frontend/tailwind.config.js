@@ -15,26 +15,30 @@ export default {
       },
       colors: {
         primary: {
-          DEFAULT: '#0A3D91',
-          50: '#eff6ff',
-          100: '#dbeafe',
-          200: '#bfdbfe',
-          300: '#93c5fd',
-          400: '#60a5fa',
-          500: '#0A3D91',
-          600: '#0A3D91',
-          700: '#072A63',
-          800: '#072A63',
-          900: '#072A63',
+          DEFAULT: '#66001F',
+          50: '#FBEFF2',
+          100: '#F5D9E0',
+          200: '#EAB4C2',
+          300: '#D67B93',
+          400: '#B84262',
+          500: '#9A1B3D',
+          600: '#66001F',
+          700: '#52001A',
+          800: '#450015',
+          900: '#3D0012',
         },
         secondary: {
-          DEFAULT: '#0A3D91',
+          DEFAULT: '#66001F',
         },
         accent: {
-          DEFAULT: '#1F2937',
+          DEFAULT: '#2B1B21',
         },
         silver: {
-          DEFAULT: '#E5E7EB',
+          DEFAULT: '#E9E0CE',
+        },
+        cream: {
+          DEFAULT: '#FEFCEF',
+          alt: '#F8F3E2',
         }
       }
     }

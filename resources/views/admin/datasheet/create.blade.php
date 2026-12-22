@@ -5,7 +5,7 @@
 @section('content')
 
 <div class="mb-6">
-    <a href="{{ route('portal.brands') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#154992] transition-colors">
+    <a href="{{ route('portal.brands') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#66001F] transition-colors">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         Back to Brands
     </a>
@@ -25,7 +25,7 @@
             <svg class="h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         </div>
         <input type="text" id="product-search" placeholder="Type product name, slug, or tags to load details..."
-               class="w-full pl-12 pr-4 py-4 bg-white border border-gray-100 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold shadow-sm">
+               class="w-full pl-12 pr-4 py-4 bg-white border border-gray-100 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold shadow-sm">
         <div id="search-results" class="hidden absolute left-0 right-0 mt-2 bg-white border border-gray-100 rounded-2xl shadow-xl z-50 max-h-64 overflow-y-auto divide-y divide-gray-50"></div>
     </div>
 </div>
@@ -43,7 +43,7 @@
             <div>
                 <label for="ds-title" class="block text-xs font-bold text-gray-700 mb-2">Product Title</label>
                 <input type="text" id="ds-title" placeholder="e.g. Asus ROG Zephyrus G14"
-                       class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold">
+                       class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold">
             </div>
 
             <!-- Prices -->
@@ -51,12 +51,12 @@
                 <div>
                     <label for="ds-price" class="block text-xs font-bold text-gray-700 mb-2">Price (JOD)</label>
                     <input type="number" id="ds-price" placeholder="e.g. 1250.00" step="0.01"
-                           class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold">
+                           class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold">
                 </div>
                 <div>
                     <label for="ds-original-price" class="block text-xs font-bold text-gray-700 mb-2">Original Price (JOD) - Optional</label>
                     <input type="number" id="ds-original-price" placeholder="e.g. 1400.00" step="0.01"
-                           class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold">
+                           class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold">
                 </div>
             </div>
 
@@ -64,7 +64,7 @@
             <div>
                 <label for="ds-url" class="block text-xs font-bold text-gray-700 mb-2">Product / Store Page URL (for QR code & footer link)</label>
                 <input type="text" id="ds-url" placeholder="e.g. https://al-saadi-shop.example.com/laptops/product/12"
-                       class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold">
+                       class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold">
             </div>
 
             <!-- Main Photo -->
@@ -76,7 +76,7 @@
                         <span id="main-image-placeholder" class="text-xs text-gray-300">No Image</span>
                     </div>
                     <div class="flex flex-col gap-2">
-                        <input type="file" id="main-image-input" accept="image/*" class="text-xs text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-[#154992] hover:file:bg-blue-100 cursor-pointer">
+                        <input type="file" id="main-image-input" accept="image/*" class="text-xs text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-[#66001F] hover:file:bg-blue-100 cursor-pointer">
                         <button type="button" id="clear-main-image" class="text-left text-[10px] font-black text-red-500 hover:text-red-700 uppercase tracking-widest hidden">Clear Image</button>
                     </div>
                 </div>
@@ -86,21 +86,21 @@
             <div>
                 <label for="ds-overview" class="block text-xs font-bold text-gray-700 mb-2">Overview Bullet Points (one per line)</label>
                 <textarea id="ds-overview" rows="4" placeholder="Intel Core i9-13900H&#10;NVIDIA RTX 4070 8GB&#10;32GB DDR5 RAM&#10;1TB NVMe Gen4 SSD"
-                          class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold"></textarea>
+                          class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold"></textarea>
             </div>
 
             <!-- Description / Specifications -->
             <div>
                 <label for="ds-description" class="block text-xs font-bold text-gray-700 mb-2">Detailed Specifications / HTML Description</label>
                 <textarea id="ds-description" rows="8" placeholder="&lt;h3&gt;Processor&lt;/h3&gt;&#10;&lt;table&gt;&#10;  &lt;tr&gt;&#10;    &lt;td&gt;CPU Model&lt;/td&gt;&#10;    &lt;td&gt;Intel Core i9-13900H&lt;/td&gt;&#10;  &lt;/tr&gt;&#10;&lt;/table&gt;"
-                          class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold font-mono"></textarea>
+                          class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold font-mono"></textarea>
                 <p class="text-[10px] text-gray-400 mt-1">Note: DomPDF automatically extracts specs using headers (h1-h6/strong) and tables (tr/td) or bullet items (li).</p>
             </div>
 
             <!-- Gallery Images -->
             <div>
                 <label class="block text-xs font-bold text-gray-700 mb-2">Additional Gallery Images (Max 5)</label>
-                <input type="file" id="gallery-images-input" accept="image/*" multiple class="text-xs text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-[#154992] hover:file:bg-blue-100 cursor-pointer mb-3">
+                <input type="file" id="gallery-images-input" accept="image/*" multiple class="text-xs text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-[#66001F] hover:file:bg-blue-100 cursor-pointer mb-3">
                 
                 <div id="gallery-previews" class="flex flex-wrap gap-3">
                     <!-- Dynamic thumbs go here -->
@@ -123,13 +123,13 @@
                     <h4 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-3">Include Components</h4>
                     <div class="flex flex-col gap-3">
                         <label class="flex items-center gap-2 text-xs font-bold text-gray-650 cursor-pointer">
-                            <input type="checkbox" id="toggle-price" checked class="rounded text-[#154992] focus:ring-[#154992]"> Include Price
+                            <input type="checkbox" id="toggle-price" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Include Price
                         </label>
                         <label class="flex items-center gap-2 text-xs font-bold text-gray-650 cursor-pointer">
-                            <input type="checkbox" id="toggle-qr" checked class="rounded text-[#154992] focus:ring-[#154992]"> Include QR Code
+                            <input type="checkbox" id="toggle-qr" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Include QR Code
                         </label>
                         <label class="flex items-center gap-2 text-xs font-bold text-gray-650 cursor-pointer">
-                            <input type="checkbox" id="toggle-link" checked class="rounded text-[#154992] focus:ring-[#154992]"> Include Product Link
+                            <input type="checkbox" id="toggle-link" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Include Product Link
                         </label>
                     </div>
                 </div>
@@ -143,7 +143,7 @@
                             <span id="brand-image-placeholder" class="text-[10px] text-gray-300">Default</span>
                         </div>
                         <div class="flex flex-col gap-1">
-                            <input type="file" id="brand-image-input" accept="image/*" class="text-xs text-gray-500 file:mr-2 file:py-1 file:px-3 file:rounded-xl file:border-0 file:text-[10px] file:font-semibold file:bg-blue-50 file:text-[#154992] hover:file:bg-blue-100 cursor-pointer">
+                            <input type="file" id="brand-image-input" accept="image/*" class="text-xs text-gray-500 file:mr-2 file:py-1 file:px-3 file:rounded-xl file:border-0 file:text-[10px] file:font-semibold file:bg-blue-50 file:text-[#66001F] hover:file:bg-blue-100 cursor-pointer">
                             <button type="button" id="clear-brand-image" class="text-left text-[9px] font-black text-red-500 hover:text-red-700 uppercase tracking-widest hidden">Reset</button>
                         </div>
                     </div>
@@ -152,7 +152,7 @@
                 <!-- Action Button -->
                 <div class="pt-6">
                     <button type="button" id="download-pdf-btn"
-                            class="w-full px-6 py-4 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed">
+                            class="w-full px-6 py-4 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                         <span>Download Datasheet PDF</span>
                     </button>

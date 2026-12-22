@@ -14,7 +14,7 @@
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             Create Quotation
         </a>
-        <a href="{{ route('portal.quotations.email_settings') }}" class="flex items-center gap-2 px-5 py-2.5 bg-[#154992] text-white text-sm font-bold rounded-xl hover:bg-blue-800 transition-all">
+        <a href="{{ route('portal.quotations.email_settings') }}" class="flex items-center gap-2 px-5 py-2.5 bg-[#66001F] text-white text-sm font-bold rounded-xl hover:bg-blue-800 transition-all">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37a1.724 1.724 0 002.572-1.065z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             Email Settings
         </a>
@@ -23,7 +23,7 @@
 
 {{-- STATS --}}
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
-    <a href="{{ route('portal.quotations') }}" class="bg-white p-5 rounded-2xl border {{ $statusFilter === 'all' ? 'border-[#154992] ring-2 ring-blue-100' : 'border-gray-100' }} shadow-sm hover:shadow-md transition-all">
+    <a href="{{ route('portal.quotations') }}" class="bg-white p-5 rounded-2xl border {{ $statusFilter === 'all' ? 'border-[#66001F] ring-2 ring-blue-100' : 'border-gray-100' }} shadow-sm hover:shadow-md transition-all">
         <div class="text-3xl font-black text-gray-900">{{ $stats['total'] }}</div>
         <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mt-1">All Quotations</div>
     </a>
@@ -47,9 +47,9 @@
         <input type="hidden" name="status" value="{{ $statusFilter }}">
         <div class="relative flex-grow min-w-[240px]">
             <svg class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-            <input type="text" name="q" value="{{ request('q') }}" placeholder="Search by name, email, product..." class="w-full pl-10 pr-4 py-2.5 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#154992] transition-all">
+            <input type="text" name="q" value="{{ request('q') }}" placeholder="Search by name, email, product..." class="w-full pl-10 pr-4 py-2.5 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#66001F] transition-all">
         </div>
-        <button type="submit" class="px-5 py-2.5 bg-[#154992] text-white text-sm font-bold rounded-xl hover:bg-blue-800 transition-all">Search</button>
+        <button type="submit" class="px-5 py-2.5 bg-[#66001F] text-white text-sm font-bold rounded-xl hover:bg-blue-800 transition-all">Search</button>
         @if(request('q'))
             <a href="{{ route('portal.quotations', ['status' => $statusFilter]) }}" class="px-5 py-2.5 bg-gray-100 text-gray-600 text-sm font-bold rounded-xl hover:bg-gray-200 transition-all">Clear</a>
         @endif
@@ -120,7 +120,7 @@
                         <td class="px-6 py-4">
                             <div class="font-semibold text-sm text-gray-700 max-w-[200px] truncate">{{ $q->product_title }}</div>
                             @if($q->product_price)
-                                <div class="text-xs text-[#154992] font-bold mt-0.5">{{ $q->product_price }}</div>
+                                <div class="text-xs text-[#66001F] font-bold mt-0.5">{{ $q->product_price }}</div>
                             @endif
                         </td>
                         <td class="px-6 py-4 text-xs text-gray-400 font-medium whitespace-nowrap">
@@ -132,7 +132,7 @@
                                 <a href="{{ route('portal.quotations.download_pdf', $q->id) }}" class="p-1.5 bg-green-50 text-green-600 hover:bg-green-100 rounded-lg border border-green-200 transition-all shrink-0" title="Download PDF">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                                 </a>
-                                <a href="{{ route('portal.quotations.show', $q->id) }}" class="px-3 py-1.5 bg-[#154992] text-white text-xs font-bold rounded-lg hover:bg-blue-800 transition-all whitespace-nowrap">
+                                <a href="{{ route('portal.quotations.show', $q->id) }}" class="px-3 py-1.5 bg-[#66001F] text-white text-xs font-bold rounded-lg hover:bg-blue-800 transition-all whitespace-nowrap">
                                     View & Reply
                                 </a>
                                 <form action="{{ route('portal.quotations.delete', $q->id) }}" method="POST" onsubmit="return confirm('Delete this quotation?')">

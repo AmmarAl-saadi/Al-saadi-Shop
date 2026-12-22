@@ -12,7 +12,7 @@
           v-for="chat in activeConversations" 
           :key="chat.id"
           @click="selectConversation(chat)"
-          :class="['p-4 border-b border-slate-50 cursor-pointer transition-all hover:bg-slate-50', selectedId === chat.id ? 'bg-blue-50 border-l-4 border-l-[#0A3D91]' : '']"
+          :class="['p-4 border-b border-slate-50 cursor-pointer transition-all hover:bg-slate-50', selectedId === chat.id ? 'bg-blue-50 border-l-4 border-l-[#66001F]' : '']"
         >
           <div class="flex justify-between items-start mb-1">
             <span class="font-bold text-sm text-slate-700 truncate w-2/3">Guest #{{ chat.guest_token.substring(0, 8) }}</span>
@@ -37,7 +37,7 @@
         <!-- Chat Header -->
         <div class="p-4 border-b border-slate-100 flex justify-between items-center bg-white shadow-sm z-10">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center text-[#0A3D91] font-bold">
+            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center text-[#66001F] font-bold">
               {{ selectedChat.guest_token.substring(0, 1).toUpperCase() }}
             </div>
             <div>
@@ -72,7 +72,7 @@
                 <img :src="apiBase + 'storage/' + msg.image_path" alt="Attachment" class="w-full h-auto object-cover max-h-64 cursor-pointer hover:opacity-90 transition-opacity" @click="openImage(apiBase + 'storage/' + msg.image_path)" />
               </div>
               
-              <div v-if="msg.body" :class="['px-4 py-3 rounded-2xl text-sm shadow-sm whitespace-pre-wrap break-words', msg.sender_type === 'guest' ? 'bg-white text-slate-800 rounded-tl-none border border-slate-100' : 'bg-[#0A3D91] text-white rounded-tr-none']" v-html="linkify(msg.body)">
+              <div v-if="msg.body" :class="['px-4 py-3 rounded-2xl text-sm shadow-sm whitespace-pre-wrap break-words', msg.sender_type === 'guest' ? 'bg-white text-slate-800 rounded-tl-none border border-slate-100' : 'bg-[#66001F] text-white rounded-tr-none']" v-html="linkify(msg.body)">
               </div>
               <span class="text-[10px] text-slate-400 mt-1 px-1">
                 {{ formatDate(msg.created_at) }}
@@ -88,13 +88,13 @@
               v-model="replyText"
               rows="1"
               placeholder="Type your reply here..."
-              class="flex-1 bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-[#0A3D91] focus:border-transparent outline-none transition-all resize-none"
+              class="flex-1 bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-[#66001F] focus:border-transparent outline-none transition-all resize-none"
               @keydown.enter.prevent="sendReply"
               :disabled="replyLoading"
             ></textarea>
             <button 
               type="submit"
-              class="bg-[#0A3D91] hover:bg-[#0d3a7a] text-white px-6 py-3 rounded-xl font-bold text-sm transition-all shadow-lg shadow-blue-900/20 disabled:opacity-50 border-none cursor-pointer"
+              class="bg-[#66001F] hover:bg-[#0d3a7a] text-white px-6 py-3 rounded-xl font-bold text-sm transition-all shadow-lg shadow-blue-900/20 disabled:opacity-50 border-none cursor-pointer"
               :disabled="replyLoading || !replyText.trim()"
             >
               Send Reply

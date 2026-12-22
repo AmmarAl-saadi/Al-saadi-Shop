@@ -5,7 +5,7 @@
 @section('content')
 
 <div class="mb-6">
-    <a href="{{ route('portal.brands') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#154992] transition-colors">
+    <a href="{{ route('portal.brands') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#66001F] transition-colors">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         Back to Brands
     </a>
@@ -16,7 +16,7 @@
         <h2 class="text-3xl font-black text-gray-900 leading-none uppercase">Create Instagram Post</h2>
         <p class="text-gray-400 font-medium mt-2 text-sm">Search a product to load your website data into a styled Instagram graphic.</p>
     </div>
-    <button type="button" id="save-post-btn" class="px-8 py-3.5 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed">
+    <button type="button" id="save-post-btn" class="px-8 py-3.5 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         Save Post
     </button>
@@ -25,7 +25,7 @@
 <div class="max-w-3xl mb-6">
     <label for="product-name-input" class="block text-[10px] font-black text-gray-400 uppercase tracking-widest mb-3">Product Name</label>
     <input type="text" id="product-name-input" placeholder="Enter product name manually or search below..."
-           class="w-full px-4 py-4 bg-white border border-gray-100 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-bold text-gray-900 shadow-sm">
+           class="w-full px-4 py-4 bg-white border border-gray-100 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-bold text-gray-900 shadow-sm">
 </div>
 
 <div class="max-w-3xl mb-8">
@@ -35,7 +35,7 @@
             <svg class="h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         </div>
         <input type="text" id="product-search" placeholder="Type product name, slug, or tags..."
-               class="w-full pl-12 pr-4 py-4 bg-white border border-gray-100 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold shadow-sm">
+               class="w-full pl-12 pr-4 py-4 bg-white border border-gray-100 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold shadow-sm">
         <div id="search-results" class="hidden absolute left-0 right-0 mt-2 bg-white border border-gray-100 rounded-2xl shadow-xl z-50 max-h-64 overflow-y-auto divide-y divide-gray-50"></div>
     </div>
 </div>
@@ -139,37 +139,37 @@
                 <h4 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-3">Visibility</h4>
                 <div class="grid grid-cols-2 gap-3">
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-logo-site" checked class="rounded text-[#154992] focus:ring-[#154992]"> Site Logo
+                        <input type="checkbox" id="toggle-logo-site" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Site Logo
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-logo-brand" checked class="rounded text-[#154992] focus:ring-[#154992]"> Brand Logo
+                        <input type="checkbox" id="toggle-logo-brand" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Brand Logo
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-sticker" class="rounded text-[#154992] focus:ring-[#154992]"> Sticker
+                        <input type="checkbox" id="toggle-sticker" class="rounded text-[#66001F] focus:ring-[#66001F]"> Sticker
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-category" class="rounded text-[#154992] focus:ring-[#154992]"> Category
+                        <input type="checkbox" id="toggle-category" class="rounded text-[#66001F] focus:ring-[#66001F]"> Category
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-title" checked class="rounded text-[#154992] focus:ring-[#154992]"> Product Title
+                        <input type="checkbox" id="toggle-title" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Product Title
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-photo" checked class="rounded text-[#154992] focus:ring-[#154992]"> Product Photo
+                        <input type="checkbox" id="toggle-photo" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Product Photo
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-overview" checked class="rounded text-[#154992] focus:ring-[#154992]"> Overview List
+                        <input type="checkbox" id="toggle-overview" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Overview List
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-website" checked class="rounded text-[#154992] focus:ring-[#154992]"> Website URL
+                        <input type="checkbox" id="toggle-website" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Website URL
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-call" class="rounded text-[#154992] focus:ring-[#154992]"> Call Us text
+                        <input type="checkbox" id="toggle-call" class="rounded text-[#66001F] focus:ring-[#66001F]"> Call Us text
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-socials" class="rounded text-[#154992] focus:ring-[#154992]"> Socials
+                        <input type="checkbox" id="toggle-socials" class="rounded text-[#66001F] focus:ring-[#66001F]"> Socials
                     </label>
                     <label class="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
-                        <input type="checkbox" id="toggle-border" checked class="rounded text-[#154992] focus:ring-[#154992]"> Border Line
+                        <input type="checkbox" id="toggle-border" checked class="rounded text-[#66001F] focus:ring-[#66001F]"> Border Line
                     </label>
                 </div>
             </div>
@@ -183,54 +183,54 @@
                     <div>
                         <div class="flex justify-between items-center mb-1">
                             <span class="text-xs font-bold text-gray-700">Product Title Size</span>
-                            <span id="val-size-title" class="text-xs font-black text-[#154992]">34px</span>
+                            <span id="val-size-title" class="text-xs font-black text-[#66001F]">34px</span>
                         </div>
-                        <input type="range" id="size-title" min="18" max="50" value="34" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#154992]">
+                        <input type="range" id="size-title" min="18" max="50" value="34" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#66001F]">
                     </div>
 
                     <!-- Category Font Size -->
                     <div>
                         <div class="flex justify-between items-center mb-1">
                             <span class="text-xs font-bold text-gray-700">Category Size</span>
-                            <span id="val-size-category" class="text-xs font-black text-[#154992]">25px</span>
+                            <span id="val-size-category" class="text-xs font-black text-[#66001F]">25px</span>
                         </div>
-                        <input type="range" id="size-category" min="12" max="40" value="25" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#154992]">
+                        <input type="range" id="size-category" min="12" max="40" value="25" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#66001F]">
                     </div>
 
                     <!-- Overview Font Size -->
                     <div>
                         <div class="flex justify-between items-center mb-1">
                             <span class="text-xs font-bold text-gray-700">Overview Size</span>
-                            <span id="val-size-overview" class="text-xs font-black text-[#154992]">22px</span>
+                            <span id="val-size-overview" class="text-xs font-black text-[#66001F]">22px</span>
                         </div>
-                        <input type="range" id="size-overview" min="12" max="32" value="22" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#154992]">
+                        <input type="range" id="size-overview" min="12" max="32" value="22" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#66001F]">
                     </div>
 
                     <!-- Footer Text Size -->
                     <div>
                         <div class="flex justify-between items-center mb-1">
                             <span class="text-xs font-bold text-gray-700">Footer Text Size</span>
-                            <span id="val-size-footer" class="text-xs font-black text-[#154992]">20px</span>
+                            <span id="val-size-footer" class="text-xs font-black text-[#66001F]">20px</span>
                         </div>
-                        <input type="range" id="size-footer" min="12" max="32" value="20" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#154992]">
+                        <input type="range" id="size-footer" min="12" max="32" value="20" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#66001F]">
                     </div>
 
                     <!-- Logos size -->
                     <div>
                         <div class="flex justify-between items-center mb-1">
                             <span class="text-xs font-bold text-gray-700">Logos Max Height</span>
-                            <span id="val-size-logos" class="text-xs font-black text-[#154992]">68px</span>
+                            <span id="val-size-logos" class="text-xs font-black text-[#66001F]">68px</span>
                         </div>
-                        <input type="range" id="size-logos" min="30" max="100" value="68" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#154992]">
+                        <input type="range" id="size-logos" min="30" max="100" value="68" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#66001F]">
                     </div>
 
                     <!-- Sticker size -->
                     <div>
                         <div class="flex justify-between items-center mb-1">
                             <span class="text-xs font-bold text-gray-700">Sticker Size</span>
-                            <span id="val-size-sticker" class="text-xs font-black text-[#154992]">120px</span>
+                            <span id="val-size-sticker" class="text-xs font-black text-[#66001F]">120px</span>
                         </div>
-                        <input type="range" id="size-sticker" min="40" max="260" value="120" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#154992]">
+                        <input type="range" id="size-sticker" min="40" max="260" value="120" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#66001F]">
                     </div>
                 </div>
             </div>
@@ -278,7 +278,7 @@
                     <!-- Custom Background Image -->
                     <div class="pt-2 border-t border-gray-50 flex flex-col gap-2">
                         <span class="text-xs font-bold text-gray-700 block">Custom Background Image</span>
-                        <input type="file" id="bg-image-input" accept="image/*" class="w-full text-xs text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-[#154992] hover:file:bg-blue-100 cursor-pointer">
+                        <input type="file" id="bg-image-input" accept="image/*" class="w-full text-xs text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-[#66001F] hover:file:bg-blue-100 cursor-pointer">
                         <button type="button" id="remove-bg-image" class="text-[10px] font-black text-red-500 hover:text-red-700 uppercase tracking-widest hidden text-left">Remove Background Image</button>
                     </div>
 

@@ -9,7 +9,7 @@
             <h2 class="text-2xl lg:text-3xl font-bold text-gray-900 leading-none">Products</h2>
             <p class="text-gray-400 font-medium mt-2 text-sm">Manage your entire inventory, prices, and stock levels.</p>
         </div>
-        <a href="{{ route('portal.products.create') }}" class="w-full sm:w-auto px-6 py-3 bg-[#154992] text-white text-xs font-bold rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2">
+        <a href="{{ route('portal.products.create') }}" class="w-full sm:w-auto px-6 py-3 bg-[#66001F] text-white text-xs font-bold rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 6v6m0 0v6m0-6h6m-6 0H6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             <span>Add new product</span>
         </a>
@@ -24,14 +24,14 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
                     </svg>
                 </div>
-                <input type="text" name="search" id="search-input" value="{{ request('search') }}" placeholder="Search products..." autocomplete="off" class="block w-full pl-10 pr-3 py-2.5 border border-gray-200 rounded-xl text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#154992]/20 focus:border-[#154992] transition-all bg-white font-medium text-gray-900">
+                <input type="text" name="search" id="search-input" value="{{ request('search') }}" placeholder="Search products..." autocomplete="off" class="block w-full pl-10 pr-3 py-2.5 border border-gray-200 rounded-xl text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#66001F]/20 focus:border-[#66001F] transition-all bg-white font-medium text-gray-900">
             </div>
             @if(request('search'))
                 <a href="{{ route('portal.products') }}" class="px-4 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-700 text-xs font-bold rounded-xl transition-all flex items-center justify-center">
                     Reset
                 </a>
             @endif
-            <button type="submit" class="px-6 py-2.5 bg-[#154992] hover:bg-blue-700 text-white text-xs font-bold rounded-xl transition-all shadow-lg shadow-blue-200">
+            <button type="submit" class="px-6 py-2.5 bg-[#66001F] hover:bg-blue-700 text-white text-xs font-bold rounded-xl transition-all shadow-lg shadow-blue-200">
                 Search
             </button>
         </form>
@@ -131,7 +131,7 @@
                         option.innerHTML = `
                             ${imgHtml}
                             <div class="flex-grow min-w-0">
-                                <div class="font-semibold text-gray-800 truncate group-hover:text-[#154992]">${item.title}</div>
+                                <div class="font-semibold text-gray-800 truncate group-hover:text-[#66001F]">${item.title}</div>
                             </div>
                         `;
 
@@ -184,7 +184,7 @@
                             <span class="text-[10px] lg:text-xs font-bold text-gray-600 bg-blue-50 px-2 lg:px-3 py-1 rounded-full border border-blue-100">{{ $product->category->title ?? 'Uncategorized' }}</span>
                         </td>
                         <td class="px-4 lg:px-8 py-5 text-right lg:text-left">
-                            <div class="text-xs lg:text-sm font-black text-[#154992] leading-none">${{ number_format($product->selling, 2) }}</div>
+                            <div class="text-xs lg:text-sm font-black text-[#66001F] leading-none">${{ number_format($product->selling, 2) }}</div>
                         </td>
                         <td class="px-4 lg:px-8 py-5 hidden sm:table-cell">
                             <span class="inline-flex items-center gap-1.5 py-1 px-2 rounded text-[10px] font-bold bg-green-50 text-green-600 uppercase tracking-wide">

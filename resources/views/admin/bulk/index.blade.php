@@ -30,7 +30,7 @@
         
         {{-- STEP 1: DOWNLOAD --}}
         <div class="bg-white rounded-3xl border border-gray-100 shadow-sm p-8 flex flex-col items-center text-center">
-            <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-[#154992] mb-6">
+            <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-[#66001F] mb-6">
                 <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </div>
             <h3 class="font-bold text-gray-900 text-lg uppercase tracking-wide">1. Download Template</h3>
@@ -52,7 +52,7 @@
                 @csrf
                 <label class="cursor-pointer">
                     <input type="file" name="file" class="hidden" onchange="submitForm()" accept=".xlsx, .xls">
-                    <div id="upload-btn" class="w-full py-4 bg-[#154992] text-white font-black text-sm rounded-2xl hover:bg-blue-800 transition-all shadow-lg shadow-blue-100">
+                    <div id="upload-btn" class="w-full py-4 bg-[#66001F] text-white font-black text-sm rounded-2xl hover:bg-blue-800 transition-all shadow-lg shadow-blue-100">
                         🚀 Choose & Upload File
                     </div>
                 </label>
@@ -62,7 +62,7 @@
     </div>
 
     {{-- INSTRUCTIONS --}}
-    <div class="mt-8 bg-[#154992] rounded-3xl p-8 text-white">
+    <div class="mt-8 bg-[#66001F] rounded-3xl p-8 text-white">
         <div class="flex items-center gap-3 mb-4">
             <svg class="w-6 h-6 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             <h4 class="font-black uppercase text-sm tracking-widest">Important Instructions</h4>

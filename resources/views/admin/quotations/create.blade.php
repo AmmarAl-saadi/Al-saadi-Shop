@@ -5,14 +5,14 @@
 @section('content')
 
 <div class="mb-6">
-    <a href="{{ route('portal.quotations') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#154992] transition-colors">
+    <a href="{{ route('portal.quotations') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#66001F] transition-colors">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         Back to Quotations
     </a>
 </div>
 
 <div class="bg-white rounded-3xl border border-gray-100 shadow-sm overflow-hidden mb-8">
-    <div class="px-8 py-6 border-b border-gray-50 bg-gradient-to-r from-[#154992] to-blue-600">
+    <div class="px-8 py-6 border-b border-gray-50 bg-gradient-to-r from-[#66001F] to-blue-600">
         <h3 class="text-lg font-black text-white">Create New Price Quotation</h3>
         <p class="text-blue-100 text-sm mt-1">Enter client information, search products, and customize prices manually.</p>
     </div>
@@ -25,7 +25,7 @@
             <div>
                 <label for="name" class="block text-xs font-black text-gray-500 uppercase tracking-widest mb-2">Customer Name *</label>
                 <input type="text" id="name" name="name" value="{{ old('name') }}" required
-                       class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold">
+                       class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold">
                 @error('name') <p class="text-red-500 text-xs mt-1">{{ $message }}</p> @enderror
             </div>
 
@@ -33,7 +33,7 @@
             <div>
                 <label for="email" class="block text-xs font-black text-gray-500 uppercase tracking-widest mb-2">Customer Email (Optional)</label>
                 <input type="email" id="email" name="email" value="{{ old('email') }}"
-                       class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold">
+                       class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold">
                 @error('email') <p class="text-red-500 text-xs mt-1">{{ $message }}</p> @enderror
             </div>
 
@@ -41,7 +41,7 @@
             <div>
                 <label for="phone" class="block text-xs font-black text-gray-500 uppercase tracking-widest mb-2">Customer Phone (Optional)</label>
                 <input type="text" id="phone" name="phone" value="{{ old('phone') }}"
-                       class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold">
+                       class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold">
                 @error('phone') <p class="text-red-500 text-xs mt-1">{{ $message }}</p> @enderror
             </div>
 
@@ -49,7 +49,7 @@
             <div>
                 <label for="company" class="block text-xs font-black text-gray-500 uppercase tracking-widest mb-2">Company Name (Optional)</label>
                 <input type="text" id="company" name="company" value="{{ old('company') }}"
-                       class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold">
+                       class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold">
                 @error('company') <p class="text-red-500 text-xs mt-1">{{ $message }}</p> @enderror
             </div>
         </div>
@@ -68,7 +68,7 @@
                             <svg class="h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                         </div>
                         <input type="text" id="product-search" placeholder="Type product name, slug, or tags to search..." 
-                               class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all">
+                               class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all">
                         
                         {{-- Search Results --}}
                         <div id="search-results" class="hidden absolute left-0 right-0 mt-2 bg-white border border-gray-100 rounded-2xl shadow-xl z-50 max-h-64 overflow-y-auto divide-y divide-gray-50">
@@ -83,21 +83,21 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="sm:col-span-2">
                             <input type="text" id="custom-title" placeholder="Product Title *" 
-                                   class="w-full px-3 py-2 border border-gray-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold font-bold">
+                                   class="w-full px-3 py-2 border border-gray-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold font-bold">
                         </div>
                         <div>
                             <input type="number" step="0.01" min="0" id="custom-price" placeholder="Price (JD) *" 
-                                   class="w-full px-3 py-2 border border-gray-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold font-bold">
+                                   class="w-full px-3 py-2 border border-gray-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold font-bold">
                         </div>
                         <div>
                             <input type="number" min="1" id="custom-qty" placeholder="Quantity *" value="1"
-                                   class="w-full px-3 py-2 border border-gray-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] transition-all font-semibold font-bold">
+                                   class="w-full px-3 py-2 border border-gray-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] transition-all font-semibold font-bold">
                         </div>
                         <div class="sm:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div class="flex-grow">
                                 <label class="block text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-1 font-bold">Product Photo (Optional)</label>
                                 <input type="file" id="custom-photo" accept="image/*"
-                                       class="w-full text-xs text-gray-500 file:mr-4 file:py-1.5 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-[#154992] hover:file:bg-blue-100">
+                                       class="w-full text-xs text-gray-500 file:mr-4 file:py-1.5 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-[#66001F] hover:file:bg-blue-100">
                             </div>
                             <button type="button" onclick="addCustomProductBtn()" 
                                     class="px-5 py-2.5 bg-green-600 text-white text-xs font-bold rounded-xl hover:bg-green-700 transition-all shadow-md shadow-green-100 self-end shrink-0">
@@ -153,7 +153,7 @@
                 </div>
                 <div class="border-t border-gray-200/60 pt-4 flex justify-between items-center">
                     <span class="text-sm font-black text-gray-800 uppercase tracking-wider">Grand Total</span>
-                    <span class="text-xl font-black text-[#154992]" id="summary-total">JD 0.00</span>
+                    <span class="text-xl font-black text-[#66001F]" id="summary-total">JD 0.00</span>
                 </div>
             </div>
         </div>
@@ -163,7 +163,7 @@
             <a href="{{ route('portal.quotations') }}" class="px-6 py-3 bg-gray-100 text-gray-600 text-sm font-bold rounded-xl hover:bg-gray-200 transition-all">
                 Cancel
             </a>
-            <button type="submit" id="submit-btn" class="px-8 py-3 bg-[#154992] text-white text-sm font-black rounded-xl hover:bg-blue-800 transition-all shadow-lg shadow-blue-100 flex items-center gap-2">
+            <button type="submit" id="submit-btn" class="px-8 py-3 bg-[#66001F] text-white text-sm font-black rounded-xl hover:bg-blue-800 transition-all shadow-lg shadow-blue-100 flex items-center gap-2">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                 Create Quotation & Download PDF
             </button>
@@ -210,7 +210,7 @@
                         <div class="font-semibold text-sm text-gray-700 max-w-[250px] truncate">{{ $q->product_title }}</div>
                         <div class="text-xs text-gray-400 mt-0.5">Qty: {{ $q->quantity }}</div>
                     </td>
-                    <td class="px-6 py-4 font-bold text-sm text-[#154992]">
+                    <td class="px-6 py-4 font-bold text-sm text-[#66001F]">
                         JD {{ number_format((float)$q->total_price, 2) }}
                     </td>
                     @if($isSuperAdmin)
@@ -229,7 +229,7 @@
                             <a href="{{ route('portal.quotations.show', $q->id) }}" class="px-3 py-1.5 bg-gray-50 text-gray-700 text-xs font-bold rounded-lg hover:bg-gray-100 transition-all border border-gray-200">
                                 View Details
                             </a>
-                            <a href="{{ route('portal.quotations.download_pdf', $q->id) }}" class="px-3 py-1.5 bg-[#154992] text-white text-xs font-bold rounded-lg hover:bg-blue-800 transition-all flex items-center gap-1">
+                            <a href="{{ route('portal.quotations.download_pdf', $q->id) }}" class="px-3 py-1.5 bg-[#66001F] text-white text-xs font-bold rounded-lg hover:bg-blue-800 transition-all flex items-center gap-1">
                                 📥 PDF
                             </a>
                         </div>
@@ -318,7 +318,7 @@
                         <div class="text-[10px] text-gray-400 mt-0.5">Price: JD ${parseFloat(p.selling).toFixed(2)}</div>
                     </div>
                 </div>
-                <button type="button" class="px-3 py-1.5 bg-[#154992]/10 text-[#154992] text-xs font-bold rounded-lg hover:bg-[#154992] hover:text-white transition-all shrink-0">Add</button>
+                <button type="button" class="px-3 py-1.5 bg-[#66001F]/10 text-[#66001F] text-xs font-bold rounded-lg hover:bg-[#66001F] hover:text-white transition-all shrink-0">Add</button>
             `;
 
             item.addEventListener('click', () => {
@@ -511,7 +511,7 @@
                             <textarea placeholder="Add optional item description (e.g. warranty, specifications, terms)..." 
                                       rows="2"
                                       oninput="updateDescription(${p.id}, this.value)"
-                                      class="w-full mt-1.5 px-3 py-2 border border-gray-200 rounded-lg text-xs focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#154992] text-gray-700 leading-relaxed resize-y">${p.description || ''}</textarea>
+                                      class="w-full mt-1.5 px-3 py-2 border border-gray-200 rounded-lg text-xs focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-[#66001F] text-gray-700 leading-relaxed resize-y">${p.description || ''}</textarea>
                         </div>
                     </div>
                 </td>

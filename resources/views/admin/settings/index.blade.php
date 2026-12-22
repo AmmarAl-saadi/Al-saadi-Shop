@@ -56,7 +56,7 @@
         </div>
 
         <div class="mt-10 flex justify-end">
-            <button type="submit" class="px-10 py-4 bg-[#154992] text-white text-sm font-black uppercase tracking-widest rounded-2xl hover:bg-blue-700 transition-all shadow-xl shadow-blue-100">
+            <button type="submit" class="px-10 py-4 bg-[#66001F] text-white text-sm font-black uppercase tracking-widest rounded-2xl hover:bg-blue-700 transition-all shadow-xl shadow-blue-100">
                 Save Global Settings
             </button>
         </div>

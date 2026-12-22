@@ -22,7 +22,7 @@
 
 {{-- INTERACTIVE STATS CARDS --}}
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
-    <div id="card-all" onclick="setFilter('all')" class="stats-card bg-white p-5 rounded-2xl border border-[#154992] ring-2 ring-blue-100 shadow-sm hover:shadow-md transition-all cursor-pointer">
+    <div id="card-all" onclick="setFilter('all')" class="stats-card bg-white p-5 rounded-2xl border border-[#66001F] ring-2 ring-blue-100 shadow-sm hover:shadow-md transition-all cursor-pointer">
         <div id="stats-total" class="text-3xl font-black text-gray-900">{{ $stats['total'] }}</div>
         <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mt-1">All Chats</div>
     </div>
@@ -53,14 +53,14 @@
         <div class="px-5 pb-4 border-b border-gray-50">
             <div class="relative">
                 <svg class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                <input type="text" id="chat-search" oninput="filterConversations()" placeholder="Search active chats..." class="w-full pl-9 pr-4 py-2.5 text-xs border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#154992] transition-all">
+                <input type="text" id="chat-search" oninput="filterConversations()" placeholder="Search active chats..." class="w-full pl-9 pr-4 py-2.5 text-xs border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#66001F] transition-all">
             </div>
         </div>
         
         <div id="conversations-list" class="flex-1 overflow-y-auto overflow-x-hidden divide-y divide-gray-50">
             <!-- Loader -->
             <div class="p-10 text-center text-gray-400">
-                <div class="animate-spin h-5 w-5 border-2 border-[#154992] border-t-transparent rounded-full mx-auto mb-2"></div>
+                <div class="animate-spin h-5 w-5 border-2 border-[#66001F] border-t-transparent rounded-full mx-auto mb-2"></div>
                 <p class="text-[10px] font-bold uppercase tracking-widest">Loading Chats...</p>
             </div>
         </div>
@@ -83,14 +83,14 @@
                     <button onclick="closeChat()" class="lg:hidden p-2 -ml-2 text-gray-400 hover:text-gray-600 transition-colors">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                     </button>
-                    <div id="avatar-circle" class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-[#154992] font-black text-xs">G</div>
+                    <div id="avatar-circle" class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-[#66001F] font-black text-xs">G</div>
                     <div>
                         <h3 id="current-guest-name" class="font-black text-xs text-gray-900 uppercase">Guest Support</h3>
                         <p id="current-guest-token" class="text-[9px] text-gray-400 font-bold uppercase tracking-tighter truncate w-32"></p>
                     </div>
                 </div>
                 <div class="flex items-center gap-2">
-                    <button onclick="markResolved()" class="px-3.5 py-2 bg-gray-50 border border-gray-200 rounded-xl text-[10px] font-black text-gray-600 hover:bg-gray-100 hover:text-[#154992] transition-all uppercase">
+                    <button onclick="markResolved()" class="px-3.5 py-2 bg-gray-50 border border-gray-200 rounded-xl text-[10px] font-black text-gray-600 hover:bg-gray-100 hover:text-[#66001F] transition-all uppercase">
                         Resolve Chat
                     </button>
                     <button onclick="deleteConversation()" class="px-3.5 py-2 bg-red-50 border border-red-200 rounded-xl text-[10px] font-black text-red-600 hover:bg-red-100 hover:text-red-700 transition-all uppercase">
@@ -115,17 +115,17 @@
 
                 <form id="reply-form" onsubmit="handleReply(event)" class="flex gap-2 lg:gap-4">
                     <input type="file" id="admin-file-input" accept="image/*" class="hidden" onchange="onAdminFileChange(event)">
-                    <button type="button" onclick="document.getElementById('admin-file-input').click()" class="bg-gray-50 text-gray-400 p-3 rounded-xl hover:text-[#154992] transition-all border border-gray-200">
+                    <button type="button" onclick="document.getElementById('admin-file-input').click()" class="bg-gray-50 text-gray-400 p-3 rounded-xl hover:text-[#66001F] transition-all border border-gray-200">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                     </button>
                     <input 
                         type="text" 
                         id="reply-input"
                         placeholder="Type your message..." 
-                        class="flex-1 bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-[#154992] focus:border-transparent outline-none transition-all"
+                        class="flex-1 bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-[#66001F] focus:border-transparent outline-none transition-all"
                         autocomplete="off"
                     >
-                    <button type="submit" class="bg-[#154992] text-white px-4 lg:px-6 py-3 rounded-xl font-black text-[10px] lg:text-xs uppercase tracking-widest shadow-lg shadow-blue-900/20 hover:scale-105 active:scale-95 transition-all">
+                    <button type="submit" class="bg-[#66001F] text-white px-4 lg:px-6 py-3 rounded-xl font-black text-[10px] lg:text-xs uppercase tracking-widest shadow-lg shadow-blue-900/20 hover:scale-105 active:scale-95 transition-all">
                         Send
                     </button>
                 </form>
@@ -240,7 +240,7 @@
         
         const activeCard = document.getElementById(`card-${filter}`);
         if (activeCard) {
-            if (filter === 'all') activeCard.className = 'stats-card bg-white p-5 rounded-2xl border border-[#154992] ring-2 ring-blue-100 shadow-sm hover:shadow-md transition-all cursor-pointer';
+            if (filter === 'all') activeCard.className = 'stats-card bg-white p-5 rounded-2xl border border-[#66001F] ring-2 ring-blue-100 shadow-sm hover:shadow-md transition-all cursor-pointer';
             if (filter === 'pending') activeCard.className = 'stats-card bg-white p-5 rounded-2xl border border-orange-400 ring-2 ring-orange-100 shadow-sm hover:shadow-md transition-all cursor-pointer';
             if (filter === 'open') activeCard.className = 'stats-card bg-white p-5 rounded-2xl border border-blue-400 ring-2 ring-blue-100 shadow-sm hover:shadow-md transition-all cursor-pointer';
             if (filter === 'resolved') activeCard.className = 'stats-card bg-white p-5 rounded-2xl border border-green-400 ring-2 ring-green-100 shadow-sm hover:shadow-md transition-all cursor-pointer';
@@ -279,7 +279,7 @@
         }
 
         list.innerHTML = filtered.map(chat => `
-            <div onclick="selectChat(${chat.id})" class="p-4 cursor-pointer hover:bg-gray-50 transition-all ${currentId == chat.id ? 'bg-blue-50 border-r-4 border-r-[#154992]' : ''}">
+            <div onclick="selectChat(${chat.id})" class="p-4 cursor-pointer hover:bg-gray-50 transition-all ${currentId == chat.id ? 'bg-blue-50 border-r-4 border-r-[#66001F]' : ''}">
                 <div class="flex justify-between items-start mb-1">
                     <span class="font-black text-[11px] text-gray-800 uppercase truncate w-3/4">Guest #${chat.guest_token.substring(0, 8)}</span>
                     <span class="text-[9px] text-gray-400 font-bold uppercase">${formatTime(chat.last_message_at)}</span>
@@ -407,7 +407,7 @@
         const isMe = msg.sender_type === 'admin';
         return `
             <div class="flex ${isMe ? 'justify-end' : 'justify-start'}" data-msg-id="${msg.id || 'temp-' + Date.now()}">
-                <div class="max-w-[85%] rounded-2xl overflow-hidden shadow-sm ${isMe ? 'bg-[#154992] text-white' : 'bg-white border border-gray-100 text-gray-800'}">
+                <div class="max-w-[85%] rounded-2xl overflow-hidden shadow-sm ${isMe ? 'bg-[#66001F] text-white' : 'bg-white border border-gray-100 text-gray-800'}">
                     ${msg.image_path ? `<img src="/storage/${msg.image_path}" class="w-full h-auto max-h-64 object-cover cursor-pointer" onclick="window.open('/storage/${msg.image_path}', '_blank')">` : ''}
                     <div class="px-4 py-2.5 text-[13px] leading-relaxed">${linkify(msg.body)}</div>
                 </div>

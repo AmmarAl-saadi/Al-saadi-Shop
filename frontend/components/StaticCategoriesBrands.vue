@@ -34,13 +34,13 @@
         <!-- Premium Overlay -->
         <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent flex flex-col justify-center px-4 sm:px-8 md:px-12">
           <div class="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-3">
-             <span class="w-6 sm:w-8 h-[2px] bg-[#0A3D91]"></span>
+             <span class="w-6 sm:w-8 h-[2px] bg-[#66001F]"></span>
              <span class="text-white text-[10px] sm:text-sm font-black uppercase tracking-widest">Protection & Safety</span>
           </div>
           <h2 class="text-white text-xl sm:text-3xl md:text-5xl lg:text-6xl font-black leading-tight uppercase mb-1 sm:mb-3">Security Solutions</h2>
           <p class="text-white/80 text-[11px] sm:text-sm md:text-lg max-w-[85%] sm:max-w-xl font-medium mb-3 sm:mb-6">Advanced CCTV, Intercom, and Access Control systems for your home & business.</p>
           <div>
-            <span class="inline-block bg-[#0A3D91] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest px-4 py-2 sm:px-8 sm:py-3 rounded-lg hover:bg-blue-700 transition-all">Explore Collection →</span>
+            <span class="inline-block bg-[#66001F] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest px-4 py-2 sm:px-8 sm:py-3 rounded-lg hover:bg-blue-700 transition-all">Explore Collection →</span>
           </div>
         </div>
       </nuxt-link>
@@ -107,13 +107,13 @@
         <!-- Premium Overlay -->
         <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent flex flex-col justify-center px-4 sm:px-8 md:px-12">
           <div class="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-3">
-             <span class="w-6 sm:w-8 h-[2px] bg-[#0A3D91]"></span>
+             <span class="w-6 sm:w-8 h-[2px] bg-[#66001F]"></span>
              <span class="text-white text-[10px] sm:text-sm font-black uppercase tracking-widest">High Performance</span>
           </div>
           <h2 class="text-white text-xl sm:text-3xl md:text-5xl lg:text-6xl font-black leading-tight uppercase mb-1 sm:mb-3">Gaming Gear</h2>
           <p class="text-white/80 text-[11px] sm:text-sm md:text-lg max-w-[85%] sm:max-w-xl font-medium mb-3 sm:mb-6">Unlock your potential with premium hardware and accessories.</p>
           <div>
-            <span class="inline-block bg-[#0A3D91] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest px-4 py-2 sm:px-8 sm:py-3 rounded-lg hover:bg-blue-700 transition-all">Shop Now →</span>
+            <span class="inline-block bg-[#66001F] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest px-4 py-2 sm:px-8 sm:py-3 rounded-lg hover:bg-blue-700 transition-all">Shop Now →</span>
           </div>
         </div>
       </nuxt-link>
@@ -239,13 +239,13 @@ const marqueeDurationRow2 = computed(() => {
 
 <style scoped>
 .category-icon-item:hover span {
-  color: #0A3D91;
+  color: #66001F;
 }
 .category-icon-item:hover div {
-  border-color: #0A3D91;
+  border-color: #66001F;
 }
 .brand-logo-item:hover {
-  border-color: #0A3D91!important;
+  border-color: #66001F!important;
 }
 
 /* Infinite Marquee animations and rules */

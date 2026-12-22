@@ -65,7 +65,7 @@
                 
                 <!-- SAVE BOX -->
                 <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm space-y-4">
-                    <button type="submit" class="w-full py-4 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2">
+                    <button type="submit" class="w-full py-4 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2">
                         Save Changes
                     </button>
                 </div>

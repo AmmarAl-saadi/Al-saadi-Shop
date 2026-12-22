@@ -5,7 +5,7 @@
 @section('content')
 
 <div class="mb-6">
-    <a href="{{ route('portal.quotations') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#154992] transition-colors">
+    <a href="{{ route('portal.quotations') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#66001F] transition-colors">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         Back to Quotations
     </a>
@@ -43,7 +43,7 @@
     <div class="bg-white rounded-3xl border border-gray-100 shadow-sm p-8">
         <div class="flex items-center gap-3 mb-6">
             <div class="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center">
-                <svg class="w-5 h-5 text-[#154992]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                <svg class="w-5 h-5 text-[#66001F]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </div>
             <div>
                 <h3 class="font-black text-gray-900">Current Email Config</h3>
@@ -81,7 +81,7 @@
                 <div class="text-xs font-bold text-red-600 mb-1">✅ Using Gmail SMTP</div>
                 <div class="text-xs text-red-500">Emails will be sent directly from your Gmail account.</div>
             @elseif($isCurrentDomain)
-                <div class="text-xs font-bold text-[#154992] mb-1">✅ Using Ammar Al-Saadi Domain Email</div>
+                <div class="text-xs font-bold text-[#66001F] mb-1">✅ Using Ammar Al-Saadi Domain Email</div>
                 <div class="text-xs text-blue-600">Currently using: {{ $config['host'] }}</div>
             @else
                 <div class="text-xs font-bold text-gray-600 mb-1">📬 Custom SMTP</div>
@@ -113,7 +113,7 @@
                         id="test_email"
                         name="test_email"
                         placeholder="your-gmail@gmail.com"
-                        class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#154992] transition-all"
+                        class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#66001F] transition-all"
                         required>
                 </div>
                 <button type="submit" class="w-full px-4 py-3 bg-green-600 text-white text-sm font-bold rounded-xl hover:bg-green-700 transition-all">
@@ -134,21 +134,21 @@
 
             <div class="space-y-4 text-sm">
                 <div class="flex gap-3">
-                    <div class="w-6 h-6 bg-[#154992] rounded-full flex items-center justify-center text-white font-black text-xs shrink-0 mt-0.5">1</div>
+                    <div class="w-6 h-6 bg-[#66001F] rounded-full flex items-center justify-center text-white font-black text-xs shrink-0 mt-0.5">1</div>
                     <div>
                         <div class="font-bold text-gray-900">Enable 2-Step Verification</div>
-                        <div class="text-gray-500 text-xs mt-0.5">Go to <a href="https://myaccount.google.com/security" target="_blank" class="text-[#154992] underline">myaccount.google.com/security</a> → Enable 2-Step Verification</div>
+                        <div class="text-gray-500 text-xs mt-0.5">Go to <a href="https://myaccount.google.com/security" target="_blank" class="text-[#66001F] underline">myaccount.google.com/security</a> → Enable 2-Step Verification</div>
                     </div>
                 </div>
                 <div class="flex gap-3">
-                    <div class="w-6 h-6 bg-[#154992] rounded-full flex items-center justify-center text-white font-black text-xs shrink-0 mt-0.5">2</div>
+                    <div class="w-6 h-6 bg-[#66001F] rounded-full flex items-center justify-center text-white font-black text-xs shrink-0 mt-0.5">2</div>
                     <div>
                         <div class="font-bold text-gray-900">Generate an App Password</div>
-                        <div class="text-gray-500 text-xs mt-0.5">Go to <a href="https://myaccount.google.com/apppasswords" target="_blank" class="text-[#154992] underline">myaccount.google.com/apppasswords</a> → Select "Mail" → Generate → Copy the 16-character password</div>
+                        <div class="text-gray-500 text-xs mt-0.5">Go to <a href="https://myaccount.google.com/apppasswords" target="_blank" class="text-[#66001F] underline">myaccount.google.com/apppasswords</a> → Select "Mail" → Generate → Copy the 16-character password</div>
                     </div>
                 </div>
                 <div class="flex gap-3">
-                    <div class="w-6 h-6 bg-[#154992] rounded-full flex items-center justify-center text-white font-black text-xs shrink-0 mt-0.5">3</div>
+                    <div class="w-6 h-6 bg-[#66001F] rounded-full flex items-center justify-center text-white font-black text-xs shrink-0 mt-0.5">3</div>
                     <div>
                         <div class="font-bold text-gray-900">Update your .env file</div>
                         <div class="mt-1 bg-gray-900 rounded-lg p-3 text-xs font-mono text-green-400 overflow-x-auto">
@@ -164,7 +164,7 @@
                     </div>
                 </div>
                 <div class="flex gap-3">
-                    <div class="w-6 h-6 bg-[#154992] rounded-full flex items-center justify-center text-white font-black text-xs shrink-0 mt-0.5">4</div>
+                    <div class="w-6 h-6 bg-[#66001F] rounded-full flex items-center justify-center text-white font-black text-xs shrink-0 mt-0.5">4</div>
                     <div>
                         <div class="font-bold text-gray-900">Clear config cache & test</div>
                         <div class="text-gray-500 text-xs mt-0.5">Run <code class="bg-gray-100 px-1 rounded">php artisan config:clear</code> then use the test form above.</div>

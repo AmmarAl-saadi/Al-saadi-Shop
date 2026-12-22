@@ -5,7 +5,7 @@
 @section('content')
 
 <div class="mb-6 flex justify-between items-center">
-    <a href="{{ route('portal.quotations') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#154992] transition-colors">
+    <a href="{{ route('portal.quotations') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#66001F] transition-colors">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         Back to Quotations
     </a>
@@ -57,7 +57,7 @@
             <div class="space-y-4">
                 <div class="flex items-start gap-3">
                     <div class="w-8 h-8 bg-blue-50 rounded-lg flex items-center justify-center shrink-0">
-                        <svg class="w-4 h-4 text-[#154992]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                        <svg class="w-4 h-4 text-[#66001F]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                     </div>
                     <div>
                         <div class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Name</div>
@@ -82,7 +82,7 @@
                     </div>
                     <div>
                         <div class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Email</div>
-                        <a href="mailto:{{ $quotation->email }}" class="font-bold text-[#154992] text-sm mt-0.5 hover:underline">{{ $quotation->email }}</a>
+                        <a href="mailto:{{ $quotation->email }}" class="font-bold text-[#66001F] text-sm mt-0.5 hover:underline">{{ $quotation->email }}</a>
                     </div>
                 </div>
                 @endif
@@ -118,14 +118,14 @@
                             <div class="flex justify-between items-center text-[10px] text-gray-500">
                                 <span>QTY: <strong>{{ $item['quantity'] }}</strong></span>
                                 <span>UNIT: <strong>JD {{ number_format($item['product_price'], 2) }}</strong></span>
-                                <span class="text-[#154992] font-extrabold">TOTAL: JD {{ number_format($item['total_price'], 2) }}</span>
+                                <span class="text-[#66001F] font-extrabold">TOTAL: JD {{ number_format($item['total_price'], 2) }}</span>
                             </div>
                         </div>
                     @endforeach
                     <div class="bg-blue-50 rounded-xl p-4 mt-3">
                         <div class="flex justify-between items-center">
-                            <span class="text-[#154992] font-black uppercase text-[10px] tracking-widest">Grand Total</span>
-                            <span class="text-[#154992] font-black text-xl">JD {{ number_format((float)$quotation->total_price, 2) }}</span>
+                            <span class="text-[#66001F] font-black uppercase text-[10px] tracking-widest">Grand Total</span>
+                            <span class="text-[#66001F] font-black text-xl">JD {{ number_format((float)$quotation->total_price, 2) }}</span>
                         </div>
                     </div>
                 </div>
@@ -147,11 +147,11 @@
 
                     @if($quotation->total_price)
                     <div class="pt-2 border-t border-blue-100 flex justify-between items-center">
-                        <span class="text-[#154992] font-black uppercase text-[10px] tracking-widest">Total Price</span>
-                        <span class="text-[#154992] font-black text-xl">{{ $quotation->total_price }}</span>
+                        <span class="text-[#66001F] font-black uppercase text-[10px] tracking-widest">Total Price</span>
+                        <span class="text-[#66001F] font-black text-xl">{{ $quotation->total_price }}</span>
                     </div>
                     @else
-                        <div class="text-[#154992] font-black text-lg mt-2">{{ $quotation->product_price }}</div>
+                        <div class="text-[#66001F] font-black text-lg mt-2">{{ $quotation->product_price }}</div>
                     @endif
                 </div>
             @endif
@@ -174,7 +174,7 @@
     {{-- RIGHT: REPLY FORM --}}
     <div class="lg:col-span-2">
         <div class="bg-white rounded-3xl border border-gray-100 shadow-sm overflow-hidden">
-            <div class="px-8 py-6 border-b border-gray-50 bg-gradient-to-r from-[#154992] to-blue-600">
+            <div class="px-8 py-6 border-b border-gray-50 bg-gradient-to-r from-[#66001F] to-blue-600">
                 <h3 class="text-lg font-black text-white">Send Email Reply</h3>
                 <p class="text-blue-200 text-sm mt-1">Compose and send your price quote directly to <strong class="text-white">{{ $quotation->email }}</strong></p>
             </div>
@@ -186,7 +186,7 @@
                     <div class="mb-5">
                         <label class="block text-xs font-black text-gray-500 uppercase tracking-widest mb-2">To</label>
                         <div class="flex items-center gap-3 px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl">
-                            <div class="w-8 h-8 bg-[#154992] rounded-full flex items-center justify-center text-white font-black text-sm shrink-0">
+                            <div class="w-8 h-8 bg-[#66001F] rounded-full flex items-center justify-center text-white font-black text-sm shrink-0">
                                 {{ strtoupper(substr($quotation->name, 0, 1)) }}
                             </div>
                             <div>
@@ -204,7 +204,7 @@
                             id="subject"
                             name="subject"
                             value="{{ old('subject', 'Price Quotation for: ' . $quotation->product_title) }}"
-                            class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#154992] transition-all font-semibold"
+                            class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#66001F] transition-all font-semibold"
                             required>
                         @error('subject') <p class="text-red-500 text-xs mt-1">{{ $message }}</p> @enderror
                     </div>
@@ -213,7 +213,7 @@
                     <div class="mb-4">
                         <label class="block text-xs font-black text-gray-500 uppercase tracking-widest mb-2">Quick Templates</label>
                         <div class="flex flex-wrap gap-2">
-                            <button type="button" onclick="applyTemplate('standard')" class="px-3 py-1.5 bg-blue-50 text-[#154992] text-xs font-bold rounded-lg hover:bg-blue-100 transition-all border border-blue-200">📄 Standard Quote</button>
+                            <button type="button" onclick="applyTemplate('standard')" class="px-3 py-1.5 bg-blue-50 text-[#66001F] text-xs font-bold rounded-lg hover:bg-blue-100 transition-all border border-blue-200">📄 Standard Quote</button>
                             <button type="button" onclick="applyTemplate('discount')" class="px-3 py-1.5 bg-green-50 text-green-600 text-xs font-bold rounded-lg hover:bg-green-100 transition-all border border-green-200">🏷 Special Offer</button>
                             <button type="button" onclick="applyTemplate('inquiry')" class="px-3 py-1.5 bg-orange-50 text-orange-600 text-xs font-bold rounded-lg hover:bg-orange-100 transition-all border border-orange-200">❓ Need More Info</button>
                             <button type="button" onclick="applyTemplate('unavailable')" class="px-3 py-1.5 bg-gray-50 text-gray-600 text-xs font-bold rounded-lg hover:bg-gray-100 transition-all border border-gray-200">❌ Unavailable</button>
@@ -227,7 +227,7 @@
                             id="message"
                             name="message"
                             rows="12"
-                            class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#154992] transition-all font-medium leading-relaxed resize-none"
+                            class="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-[#66001F] transition-all font-medium leading-relaxed resize-none"
                             placeholder="Write your price quote reply here..."
                             required>{{ old('message') }}</textarea>
                         @error('message') <p class="text-red-500 text-xs mt-1">{{ $message }}</p> @enderror
@@ -235,7 +235,7 @@
 
                     {{-- EMAIL PREVIEW INFO --}}
                     <div class="mb-6 p-4 bg-blue-50 border border-blue-100 rounded-xl">
-                        <div class="flex items-center gap-2 text-xs font-bold text-[#154992] mb-1">
+                        <div class="flex items-center gap-2 text-xs font-bold text-[#66001F] mb-1">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                             Email Preview
                         </div>
@@ -247,7 +247,7 @@
 
                     {{-- SUBMIT --}}
                     <div class="flex items-center gap-4">
-                        <button type="submit" id="send-btn" class="flex-grow flex items-center justify-center gap-2 px-6 py-3.5 bg-[#154992] text-white text-sm font-black rounded-xl hover:bg-blue-800 transition-all shadow-lg shadow-blue-200">
+                        <button type="submit" id="send-btn" class="flex-grow flex items-center justify-center gap-2 px-6 py-3.5 bg-[#66001F] text-white text-sm font-black rounded-xl hover:bg-blue-800 transition-all shadow-lg shadow-blue-200">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                             Send Email Reply
                         </button>

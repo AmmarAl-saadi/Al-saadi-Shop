@@ -9,7 +9,7 @@
             <h2 class="text-3xl font-black text-gray-900 leading-none uppercase">Home Sliders</h2>
             <p class="text-gray-400 font-medium mt-2 text-sm">Manage the main hero images at the top of your website.</p>
         </div>
-        <a href="{{ route('portal.home_slider.create') }}" class="px-6 py-3 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center gap-2">
+        <a href="{{ route('portal.home_slider.create') }}" class="px-6 py-3 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center gap-2">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 6v6m0 0v6m0-6h6m-6 0H6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             Add New Slider
         </a>

@@ -62,7 +62,7 @@
                                 <option value="0" {{ $collection->status == 0 ? 'selected' : '' }}>Private</option>
                             </select>
                         </div>
-                        <button type="submit" class="px-6 py-3 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">
+                        <button type="submit" class="px-6 py-3 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">
                             Save Details
                         </button>
                     </div>
@@ -214,7 +214,7 @@
                         <label class="block text-[10px] font-black text-gray-400 uppercase tracking-widest mb-2">Number of Products to Add</label>
                         <input type="number" name="quantity" required min="1" max="500" value="10" class="w-full px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 outline-none transition-all text-sm font-semibold">
                     </div>
-                    <button type="submit" class="w-full py-4 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2">
+                    <button type="submit" class="w-full py-4 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2">
                         Add Category Products
                     </button>
                 </form>
@@ -300,7 +300,7 @@
                 // Enable button
                 addBtn.disabled = false;
                 addBtn.classList.remove('bg-gray-100', 'text-gray-400', 'cursor-not-allowed');
-                addBtn.classList.add('bg-[#154992]', 'text-white', 'hover:bg-blue-700', 'shadow-lg', 'shadow-blue-200');
+                addBtn.classList.add('bg-[#66001F]', 'text-white', 'hover:bg-blue-700', 'shadow-lg', 'shadow-blue-200');
             });
         });
 
@@ -313,7 +313,7 @@
             // Disable button
             addBtn.disabled = true;
             addBtn.classList.add('bg-gray-100', 'text-gray-400', 'cursor-not-allowed');
-            addBtn.classList.remove('bg-[#154992]', 'text-white', 'hover:bg-blue-700', 'shadow-lg', 'shadow-blue-200');
+            addBtn.classList.remove('bg-[#66001F]', 'text-white', 'hover:bg-blue-700', 'shadow-lg', 'shadow-blue-200');
         }
 
         // CATEGORIES FILTER & TOGGLE ALL

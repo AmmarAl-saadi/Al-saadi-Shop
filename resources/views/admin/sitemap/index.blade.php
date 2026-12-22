@@ -44,14 +44,14 @@
                             name="content" 
                             id="content" 
                             rows="25" 
-                            class="w-full font-mono text-sm p-5 bg-gray-900 text-green-400 border border-gray-800 rounded-2xl focus:outline-none focus:ring-2 focus:ring-[#154992]"
+                            class="w-full font-mono text-sm p-5 bg-gray-900 text-green-400 border border-gray-800 rounded-2xl focus:outline-none focus:ring-2 focus:ring-[#66001F]"
                             placeholder="Enter valid XML sitemap content..."
                             required
                         >{{ old('content', $content) }}</textarea>
                     </div>
 
                     <div class="flex justify-end">
-                        <button type="submit" class="px-6 py-3 bg-[#154992] text-white text-xs font-bold uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-md">
+                        <button type="submit" class="px-6 py-3 bg-[#66001F] text-white text-xs font-bold uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-md">
                             Save Changes
                         </button>
                     </div>
@@ -65,19 +65,19 @@
                 <h3 class="text-sm font-black text-gray-800 uppercase tracking-widest mb-4">SEO Guidelines</h3>
                 <ul class="space-y-4 text-xs font-medium text-gray-500">
                     <li class="flex gap-3">
-                        <span class="w-1.5 h-1.5 bg-[#154992] rounded-full mt-1.5 flex-shrink-0"></span>
+                        <span class="w-1.5 h-1.5 bg-[#66001F] rounded-full mt-1.5 flex-shrink-0"></span>
                         <span>Ensure the XML is well-formed. Missing tags or unescaped characters (like & instead of &amp;) will break the sitemap parsing for Google.</span>
                     </li>
                     <li class="flex gap-3">
-                        <span class="w-1.5 h-1.5 bg-[#154992] rounded-full mt-1.5 flex-shrink-0"></span>
+                        <span class="w-1.5 h-1.5 bg-[#66001F] rounded-full mt-1.5 flex-shrink-0"></span>
                         <span>Keep priority values between 0.1 and 1.0 (with 1.0 being the homepage).</span>
                     </li>
                     <li class="flex gap-3">
-                        <span class="w-1.5 h-1.5 bg-[#154992] rounded-full mt-1.5 flex-shrink-0"></span>
+                        <span class="w-1.5 h-1.5 bg-[#66001F] rounded-full mt-1.5 flex-shrink-0"></span>
                         <span>Avoid listing URLs that redirect or return 404 error codes. Only include canonical indexable pages.</span>
                     </li>
                     <li class="flex gap-3">
-                        <span class="w-1.5 h-1.5 bg-[#154992] rounded-full mt-1.5 flex-shrink-0"></span>
+                        <span class="w-1.5 h-1.5 bg-[#66001F] rounded-full mt-1.5 flex-shrink-0"></span>
                         <span>Search engines like Google search for this file automatically at your domain root (e.g. <code>/sitemap.xml</code>).</span>
                     </li>
                 </ul>

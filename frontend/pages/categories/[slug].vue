@@ -4,9 +4,9 @@
     <div style="background:#FFFFFF;border-bottom:1px solid #EEEEEE;padding:12px 0;">
       <div class="max-w-[1800px] mx-auto px-4">
         <div style="display:flex;align-items:center;font-size:13px;color:#888888;flex-wrap:wrap;gap:8px;">
-          <nuxt-link to="/" style="color:#0A3D91;text-decoration:none;">Home</nuxt-link>
+          <nuxt-link to="/" style="color:#66001F;text-decoration:none;">Home</nuxt-link>
           <span>/</span>
-          <nuxt-link to="/categories" style="color:#0A3D91;text-decoration:none;">Categories</nuxt-link>
+          <nuxt-link to="/categories" style="color:#66001F;text-decoration:none;">Categories</nuxt-link>
           <span>/</span>
           <span style="color:#333333;font-weight:600;">{{ category?.title }}</span>
         </div>
@@ -40,7 +40,7 @@
 
       <template v-else-if="category?.sub_categories?.length">
         <div style="display:flex;align-items:center;margin-bottom:24px;">
-          <div style="background:#0A3D91;padding:6px 14px;flex-shrink:0;">
+          <div style="background:#66001F;padding:6px 14px;flex-shrink:0;">
             <span style="color:#FFFFFF;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;">Sub-Categories</span>
           </div>
           <div style="height:2px;flex-grow:1;background:#DDDDDD;margin-left:12px;"></div>
@@ -52,7 +52,7 @@
             :key="sub.id"
             :to="`/categories/${sub.slug}`"
             style="background:#FFFFFF;border:1px solid #EEEEEE;padding:20px;display:flex;flex-direction:column;align-items:center;text-decoration:none;transition:all 0.3s;border-radius:8px;height:100%;"
-            class="hover:shadow-md hover:border-[#0A3D91] group"
+            class="hover:shadow-md hover:border-[#66001F] group"
           >
             <div style="width:70px;height:70px;display:flex;align-items:center;justify-content:center;margin-bottom:15px;overflow:hidden;flex-shrink:0;">
               <img :src="thumbImageURL(sub)" :alt="sub.title" style="width:100%;height:100%;object-fit:contain;transition:transform 0.3s;" class="group-hover:scale-110">
@@ -68,7 +68,7 @@
           <div style="font-size:64px;margin-bottom:20px;">📦</div>
           <h3 style="font-size:22px;font-weight:700;color:#333333;margin-bottom:12px;">{{ category?.title }}</h3>
           <p style="color:#888888;margin-bottom:30px;max-width:400px;margin-left:auto;margin-right:auto;font-size:16px;">Browse our full selection of products in this category.</p>
-          <nuxt-link :to="`/${category?.slug}/products`" style="background:#0A3D91;color:#FFFFFF;padding:12px 32px;border-radius:6px;text-decoration:none;font-weight:700;display:inline-block;transition:all 0.2s;" class="hover:bg-[#0d3a7a] hover:scale-105">View All Products</nuxt-link>
+          <nuxt-link :to="`/${category?.slug}/products`" style="background:#66001F;color:#FFFFFF;padding:12px 32px;border-radius:6px;text-decoration:none;font-weight:700;display:inline-block;transition:all 0.2s;" class="hover:bg-[#0d3a7a] hover:scale-105">View All Products</nuxt-link>
         </div>
       </template>
 

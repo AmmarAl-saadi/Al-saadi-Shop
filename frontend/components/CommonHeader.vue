@@ -13,15 +13,15 @@
 
       <!-- Center Contact Info (Desktop Only) -->
       <div class="hidden lg:flex items-center justify-center gap-3 text-[13px] font-normal text-black">
-        <a href="tel:+962782683333" class="hover:text-[#0d4d92] transition-colors hover:underline">+962 7 8268 3333</a>
+        <a href="tel:+962778265676" class="hover:text-[#66001F] transition-colors hover:underline">+962 77 826 5676</a>
         <span class="text-gray-300">|</span>
-        <a href="mailto:ammar.bzns@outlook.com" class="hover:text-[#0d4d92] transition-colors hover:underline">ammar.bzns@outlook.com</a>
+        <a href="mailto:ammar.bzns@outlook.com" class="hover:text-[#66001F] transition-colors hover:underline">ammar.bzns@outlook.com</a>
       </div>
 
       <!-- Right Side Links (Wishlist, Compare, Cart, Track Order, Quotation - Desktop) -->
       <div class="hidden lg:flex items-center gap-7 flex-shrink-0" style="margin-left: auto !important;">
         <!-- Wishlist -->
-        <nuxt-link to="/profile/wishlists" class="flex items-center gap-1.5 hover:text-[#0d4d92] text-black transition-colors">
+        <nuxt-link to="/profile/wishlists" class="flex items-center gap-1.5 hover:text-[#66001F] text-black transition-colors">
           <svg class="w-[16px] h-[16px] text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
           </svg>
@@ -29,7 +29,7 @@
         </nuxt-link>
 
         <!-- Compare -->
-        <nuxt-link to="/profile/compared" class="flex items-center gap-1.5 hover:text-[#0d4d92] text-black transition-colors">
+        <nuxt-link to="/profile/compared" class="flex items-center gap-1.5 hover:text-[#66001F] text-black transition-colors">
           <svg class="w-[16px] h-[16px] text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/>
           </svg>
@@ -37,7 +37,7 @@
         </nuxt-link>
 
         <!-- Cart -->
-        <nuxt-link to="/cart" class="flex items-center gap-1.5 hover:text-[#0d4d92] text-black transition-colors relative">
+        <nuxt-link to="/cart" class="flex items-center gap-1.5 hover:text-[#66001F] text-black transition-colors relative">
           <div class="relative">
             <svg class="w-[17px] h-[17px] text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
@@ -48,7 +48,7 @@
         </nuxt-link>
 
         <!-- Track Order -->
-        <nuxt-link to="/track-order" class="flex items-center gap-1.5 hover:text-[#0d4d92] text-black transition-colors">
+        <nuxt-link to="/track-order" class="flex items-center gap-1.5 hover:text-[#66001F] text-black transition-colors">
           <svg class="w-[17px] h-[17px] text-black" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
             <rect x="1" y="3" width="15" height="13" />
             <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
@@ -59,7 +59,7 @@
         </nuxt-link>
 
         <!-- Quotation -->
-        <button @click.prevent="openQuotationWizard" class="flex items-center gap-1.5 hover:text-[#0d4d92] text-black transition-colors border-0 bg-transparent outline-none">
+        <button @click.prevent="openQuotationWizard" class="flex items-center gap-1.5 hover:text-[#66001F] text-black transition-colors border-0 bg-transparent outline-none">
           <svg class="w-[17px] h-[17px] text-black" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
           </svg>
@@ -80,11 +80,11 @@
           <div class="w-full lg:w-auto flex items-center justify-between lg:justify-start lg:gap-4 flex-shrink-0 !static">
             <!-- Logo -->
             <div style="flex-shrink: 0 !important;">
-              <nuxt-link to="/" style="display: flex !important; align-items: center !important;">
-                <img v-if="!showTextLogo" src="/images/logo.png" style="height: 38px !important; width: auto !important;" alt="Ammar Al-Saadi Logo" @error="handleLogoError">
-                <div v-else style="display: flex !important; flex-direction: column !important;">
-                  <span style="color: #0f172a !important; font-weight: 900 !important; font-size: 16px !important; letter-spacing: -0.05em !important; line-height: 1 !important; font-style: italic !important;">DIGITAL CREATIVITY</span>
-                  <span style="color: #0d4d92 !important; font-weight: 700 !important; font-size: 10px !important; letter-spacing: 0.2em !important; text-transform: uppercase !important; margin-left: 2px !important;">TECH SHOP</span>
+              <nuxt-link to="/" style="display: flex !important; align-items: center !important; gap: 10px !important;">
+                <img src="/images/ammar-logo.png" style="height: 40px !important; width: 40px !important; border-radius: 9999px !important; object-fit: cover !important; border: 2px solid #66001F !important;" alt="Al-Saadi Shop">
+                <div style="display: flex !important; flex-direction: column !important;">
+                  <span style="color: #66001F !important; font-weight: 800 !important; font-size: 17px !important; line-height: 1.05 !important;">Al-Saadi Shop</span>
+                  <span style="color: #6E5A60 !important; font-weight: 600 !important; font-size: 10px !important; letter-spacing: 0.08em !important; text-transform: uppercase !important;">Tech &amp; Security</span>
                 </div>
               </nuxt-link>
             </div>
@@ -93,7 +93,7 @@
             <div class="hidden lg:flex items-center gap-4 ml-2 !static">
               <!-- Categories Dropdown Trigger & Mega Menu -->
               <div v-outside-click="closeCategoriesMegaMenu" class="!static">
-                <button @click.prevent="toggleCategoriesMegaMenu" class="flex items-center gap-2 text-gray-800 hover:text-[#0d4d92] transition-colors text-[14px] font-bold uppercase tracking-wide outline-none">
+                <button @click.prevent="toggleCategoriesMegaMenu" class="flex items-center gap-2 text-gray-800 hover:text-[#66001F] transition-colors text-[14px] font-bold uppercase tracking-wide outline-none">
                   <svg class="w-[18px] h-[18px] text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <rect x="4" y="4" width="6" height="6" rx="1" />
                     <rect x="14" y="4" width="6" height="6" rx="1" />
@@ -115,7 +115,7 @@
                           @mouseenter="selectParentCat(category.id)"
                           @click="selectParentCat(category.id)"
                           class="group px-4 py-3 rounded-xl text-[14.5px] font-bold transition-all duration-150 cursor-pointer"
-                          :class="selectedParentCatId === category.id ? 'bg-[#f0f5fa] text-[#0d4d92] shadow-sm' : 'text-gray-700 hover:bg-gray-50 hover:text-[#0d4d92]'"
+                          :class="selectedParentCatId === category.id ? 'bg-[#FBEFF2] text-[#66001F] shadow-sm' : 'text-gray-700 hover:bg-gray-50 hover:text-[#66001F]'"
                           style="display: flex; align-items: center; justify-content: space-between; text-align: left; width: 100%;"
                         >
                           <div class="flex items-center gap-3 truncate">
@@ -126,7 +126,7 @@
                             />
                             <span class="truncate">{{ category.title }}</span>
                           </div>
-                          <svg class="w-4 h-4 text-gray-400 group-hover:text-[#0d4d92] group-hover:translate-x-0.5 transition-all" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                          <svg class="w-4 h-4 text-gray-400 group-hover:text-[#66001F] group-hover:translate-x-0.5 transition-all" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
                           </svg>
                         </div>
@@ -142,7 +142,7 @@
                           {{ selectedParentCat.title }}
                         </h3>
                         <div style="display: flex; justify-content: flex-end;">
-                          <nuxt-link :to="categoryLink(selectedParentCat)" @click="closeCategoriesMegaMenu" class="text-[12.5px] font-bold text-[#0d4d92] hover:underline flex items-center gap-1">
+                          <nuxt-link :to="categoryLink(selectedParentCat)" @click="closeCategoriesMegaMenu" class="text-[12.5px] font-bold text-[#66001F] hover:underline flex items-center gap-1">
                             <span>View All Products</span>
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                               <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
@@ -159,7 +159,7 @@
                             :key="`sub-cat-${j}`"
                             :to="subCategoryLink(subCat, selectedParentCat)"
                             @click="closeCategoriesMegaMenu"
-                            class="group bg-white p-4 rounded-2xl border border-gray-100/90 hover:shadow-lg hover:border-[#0d4d92]/30 hover:bg-[#f0f5fa]/20 transition-all duration-300 flex items-center gap-4"
+                            class="group bg-white p-4 rounded-2xl border border-gray-100/90 hover:shadow-lg hover:border-[#66001F]/30 hover:bg-[#FBEFF2]/20 transition-all duration-300 flex items-center gap-4"
                             style="display: flex !important; justify-content: flex-start !important; text-align: left !important; width: 100% !important;"
                           >
                             <img
@@ -167,7 +167,7 @@
                               class="w-14 h-14 rounded-xl object-contain bg-gray-50 p-1.5 border border-gray-100 transition-transform duration-300 group-hover:scale-110 flex-shrink-0"
                               alt=""
                             />
-                            <span class="text-[13.5px] font-bold text-gray-700 group-hover:text-[#0d4d92] transition-colors tracking-wide uppercase whitespace-normal break-words leading-tight">
+                            <span class="text-[13.5px] font-bold text-gray-700 group-hover:text-[#66001F] transition-colors tracking-wide uppercase whitespace-normal break-words leading-tight">
                               {{ subCat.title }}
                             </span>
                           </nuxt-link>
@@ -187,7 +187,7 @@
               </div>
 
               <!-- Products Link -->
-              <nuxt-link to="/search" class="flex items-center gap-2 text-gray-800 hover:text-[#0d4d92] transition-colors text-[14px] font-bold uppercase tracking-wide">
+              <nuxt-link to="/search" class="flex items-center gap-2 text-gray-800 hover:text-[#66001F] transition-colors text-[14px] font-bold uppercase tracking-wide">
                 <svg class="w-[18px] h-[18px] text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
                 </svg>
@@ -195,7 +195,7 @@
               </nuxt-link>
 
               <!-- Other dynamic links from admin (if any) -->
-              <nuxt-link v-for="(item, i) in headerLeft" :key="`l-${i}`" :to="getUrl(item)" class="flex items-center gap-2 text-gray-800 hover:text-[#0d4d92] transition-colors text-[14px] font-bold uppercase tracking-wide">
+              <nuxt-link v-for="(item, i) in headerLeft" :key="`l-${i}`" :to="getUrl(item)" class="flex items-center gap-2 text-gray-800 hover:text-[#66001F] transition-colors text-[14px] font-bold uppercase tracking-wide">
                 <span>{{ getTitle(item) }}</span>
               </nuxt-link>
             </div>
@@ -203,28 +203,28 @@
             <!-- Mobile Right Side Icons (Only shown on mobile) -->
             <div class="hidden items-center gap-2 sm:gap-3">
               <!-- Quotation -->
-              <button @click.prevent="openQuotationWizard" class="text-black hover:text-[#0d4d92] p-1 transition-colors border-0 bg-transparent outline-none">
+              <button @click.prevent="openQuotationWizard" class="text-black hover:text-[#66001F] p-1 transition-colors border-0 bg-transparent outline-none">
                 <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
                 </svg>
               </button>
 
               <!-- Wishlist -->
-              <nuxt-link to="/profile/wishlists" class="text-black hover:text-[#0d4d92] p-1 transition-colors">
+              <nuxt-link to="/profile/wishlists" class="text-black hover:text-[#66001F] p-1 transition-colors">
                 <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
                 </svg>
               </nuxt-link>
 
               <!-- Compare -->
-              <nuxt-link to="/profile/compared" class="text-black hover:text-[#0d4d92] p-1 transition-colors">
+              <nuxt-link to="/profile/compared" class="text-black hover:text-[#66001F] p-1 transition-colors">
                 <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/>
                 </svg>
               </nuxt-link>
 
               <!-- Track Order -->
-              <nuxt-link to="/track-order" class="text-black hover:text-[#0d4d92] p-1 transition-colors">
+              <nuxt-link to="/track-order" class="text-black hover:text-[#66001F] p-1 transition-colors">
                 <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
                   <rect x="1" y="3" width="15" height="13" />
                   <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
@@ -234,18 +234,18 @@
               </nuxt-link>
 
               <!-- Cart -->
-              <nuxt-link to="/cart" class="text-black hover:text-[#0d4d92] p-1 relative transition-colors">
+              <nuxt-link to="/cart" class="text-black hover:text-[#66001F] p-1 relative transition-colors">
                 <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
                 </svg>
-                <span v-if="cartCount > 0" class="absolute -top-1 -right-1.5 bg-[#0d4d92] text-white text-[8px] w-3.5 h-3.5 rounded-full flex items-center justify-center font-bold">{{ cartCount }}</span>
+                <span v-if="cartCount > 0" class="absolute -top-1 -right-1.5 bg-[#66001F] text-white text-[8px] w-3.5 h-3.5 rounded-full flex items-center justify-center font-bold">{{ cartCount }}</span>
               </nuxt-link>
             </div>
           </div>
 
           <!-- Stretched Search Bar (Fills remaining 2/3 space perfectly) -->
           <div class="hidden lg:block flex-grow relative z-[120]" v-outside-click="blurSearchInput">
-            <form @submit.prevent="search" class="flex items-center w-full bg-white rounded-lg overflow-hidden border border-gray-300 focus-within:border-[#0d4d92] focus-within:ring-1 focus-within:ring-[#0d4d92] transition-all">
+            <form @submit.prevent="search" class="flex items-center w-full bg-white rounded-lg overflow-hidden border border-gray-300 focus-within:border-[#66001F] focus-within:ring-1 focus-within:ring-[#66001F] transition-all">
               <input
                 @focus="openSearchPopup"
                 v-model="searchedText"
@@ -254,7 +254,7 @@
                 class="w-full h-10 px-4 text-[14px] text-gray-800 bg-transparent border-0 outline-none"
                 style="border: none !important; outline: none !important; box-shadow: none !important; border-radius: 0 !important; background: transparent !important;"
               >
-              <button type="submit" class="bg-[#0d4d92] hover:bg-[#0c437f] text-white px-5 h-10 flex items-center justify-center transition-all flex-shrink-0" style="border: none !important; outline: none !important; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important;">
+              <button type="submit" class="bg-[#66001F] hover:bg-[#52001A] text-white px-5 h-10 flex items-center justify-center transition-all flex-shrink-0" style="border: none !important; outline: none !important; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important;">
                 <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
                 </svg>
@@ -271,7 +271,7 @@
 
       <!-- Mobile Only Search Bar (Full Width) -->
       <div class="block lg:hidden w-full px-4 pb-3 pt-1 relative" v-outside-click="blurSearchInput">
-        <form @submit.prevent="search" class="flex items-center w-full bg-white rounded-lg overflow-hidden border border-gray-300 focus-within:border-[#0d4d92] focus-within:ring-1 focus-within:ring-[#0d4d92] transition-all">
+        <form @submit.prevent="search" class="flex items-center w-full bg-white rounded-lg overflow-hidden border border-gray-300 focus-within:border-[#66001F] focus-within:ring-1 focus-within:ring-[#66001F] transition-all">
           <input
             @focus="openSearchPopup"
             v-model="searchedText"
@@ -280,7 +280,7 @@
             class="w-full h-10 px-4 text-[14px] text-gray-800 bg-transparent border-0 outline-none"
             style="border: none !important; outline: none !important; box-shadow: none !important; border-radius: 0 !important; background: transparent !important;"
           >
-          <button type="submit" class="bg-[#0d4d92] hover:bg-[#0c437f] text-white px-5 h-10 flex items-center justify-center transition-all flex-shrink-0" style="border: none !important; outline: none !important; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important;">
+          <button type="submit" class="bg-[#66001F] hover:bg-[#52001A] text-white px-5 h-10 flex items-center justify-center transition-all flex-shrink-0" style="border: none !important; outline: none !important; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important;">
             <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
             </svg>
@@ -294,7 +294,7 @@
       <!-- Mobile Only Navigation Row -->
       <div class="flex lg:hidden items-center justify-between border-t border-gray-200 bg-white px-4 py-2.5 text-[13px] font-bold uppercase tracking-wide">
         <!-- Categories Trigger -->
-        <button @click.prevent="toggleMobileMegaMenu" class="flex-1 flex items-center justify-center gap-2 py-2 text-gray-800 hover:text-[#0d4d92] border-r border-gray-100 transition-colors outline-none">
+        <button @click.prevent="toggleMobileMegaMenu" class="flex-1 flex items-center justify-center gap-2 py-2 text-gray-800 hover:text-[#66001F] border-r border-gray-100 transition-colors outline-none">
           <svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <rect x="4" y="4" width="6" height="6" rx="1" />
             <rect x="14" y="4" width="6" height="6" rx="1" />
@@ -305,7 +305,7 @@
         </button>
 
         <!-- Products Link -->
-        <nuxt-link to="/search" class="flex-1 flex items-center justify-center gap-2 py-2 text-gray-800 hover:text-[#0d4d92] transition-colors">
+        <nuxt-link to="/search" class="flex-1 flex items-center justify-center gap-2 py-2 text-gray-800 hover:text-[#66001F] transition-colors">
           <svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
           </svg>
@@ -319,8 +319,8 @@
           <div class="px-4 py-2 divide-y divide-gray-100">
             <div v-for="(category, i) in sortedCategories" :key="`mob-cat-${i}`" class="py-2.5">
               <!-- Parent Category Header -->
-              <button @click.prevent="toggleMobileParent(category.id)" class="w-full px-1 text-[13.5px] font-semibold text-gray-800 hover:text-[#0d4d92] outline-none" style="display: flex; align-items: center; justify-content: space-between; text-align: left; width: 100%; border: none; background: transparent; padding-top: 4px; padding-bottom: 4px;">
-                <span class="text-gray-800 hover:text-[#0d4d92]">{{ category.title }}</span>
+              <button @click.prevent="toggleMobileParent(category.id)" class="w-full px-1 text-[13.5px] font-semibold text-gray-800 hover:text-[#66001F] outline-none" style="display: flex; align-items: center; justify-content: space-between; text-align: left; width: 100%; border: none; background: transparent; padding-top: 4px; padding-bottom: 4px;">
+                <span class="text-gray-800 hover:text-[#66001F]">{{ category.title }}</span>
                 <svg class="w-4 h-4 text-gray-400 transition-transform duration-200" :class="{'rotate-180': mobileExpandedParentId === category.id}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                 </svg>
@@ -333,12 +333,12 @@
                   :key="`mob-sub-${j}`"
                   :to="subCategoryLink(subCat, category)"
                   @click="closeMobileMegaMenu"
-                  class="block py-0.5 text-[12.5px] font-semibold text-gray-700 hover:text-[#0d4d92] transition-colors"
+                  class="block py-0.5 text-[12.5px] font-semibold text-gray-700 hover:text-[#66001F] transition-colors"
                 >
                   {{ subCat.title }}
                 </nuxt-link>
                 <!-- View All Link for Parent Category -->
-                <nuxt-link :to="categoryLink(category)" @click="closeMobileMegaMenu" class="block text-[12.5px] font-bold text-[#0d4d92] pt-1.5 hover:underline">
+                <nuxt-link :to="categoryLink(category)" @click="closeMobileMegaMenu" class="block text-[12.5px] font-bold text-[#66001F] pt-1.5 hover:underline">
                   View All {{ category.title }} →
                 </nuxt-link>
               </div>
@@ -354,7 +354,7 @@
     <!-- Mobile Bottom Navigation Bar -->
     <div class="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 shadow-[0_-4px_10px_rgba(0,0,0,0.05)] z-[150] flex justify-around items-center py-2 px-2 safe-area-bottom text-black">
       <!-- Quotation -->
-      <button @click.prevent="openQuotationWizard" class="flex flex-col items-center justify-center flex-1 text-black hover:text-[#0d4d92] transition-colors border-0 bg-transparent outline-none">
+      <button @click.prevent="openQuotationWizard" class="flex flex-col items-center justify-center flex-1 text-black hover:text-[#66001F] transition-colors border-0 bg-transparent outline-none">
         <svg class="w-[20px] h-[20px] text-black" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
         </svg>
@@ -362,7 +362,7 @@
       </button>
 
       <!-- Wishlist -->
-      <nuxt-link to="/profile/wishlists" class="flex flex-col items-center justify-center flex-1 transition-colors hover:text-[#0d4d92]" :class="route.path === '/profile/wishlists' ? 'text-[#0d4d92]' : 'text-black'">
+      <nuxt-link to="/profile/wishlists" class="flex flex-col items-center justify-center flex-1 transition-colors hover:text-[#66001F]" :class="route.path === '/profile/wishlists' ? 'text-[#66001F]' : 'text-black'">
         <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
         </svg>
@@ -370,7 +370,7 @@
       </nuxt-link>
 
       <!-- Compare -->
-      <nuxt-link to="/profile/compared" class="flex flex-col items-center justify-center flex-1 transition-colors hover:text-[#0d4d92]" :class="route.path === '/profile/compared' ? 'text-[#0d4d92]' : 'text-black'">
+      <nuxt-link to="/profile/compared" class="flex flex-col items-center justify-center flex-1 transition-colors hover:text-[#66001F]" :class="route.path === '/profile/compared' ? 'text-[#66001F]' : 'text-black'">
         <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/>
         </svg>
@@ -378,7 +378,7 @@
       </nuxt-link>
 
       <!-- Track Order -->
-      <nuxt-link to="/track-order" class="flex flex-col items-center justify-center flex-1 transition-colors hover:text-[#0d4d92]" :class="route.path === '/track-order' ? 'text-[#0d4d92]' : 'text-black'">
+      <nuxt-link to="/track-order" class="flex flex-col items-center justify-center flex-1 transition-colors hover:text-[#66001F]" :class="route.path === '/track-order' ? 'text-[#66001F]' : 'text-black'">
         <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
           <rect x="1" y="3" width="15" height="13" />
           <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
@@ -389,12 +389,12 @@
       </nuxt-link>
 
       <!-- Cart -->
-      <nuxt-link to="/cart" class="flex flex-col items-center justify-center flex-1 relative transition-colors hover:text-[#0d4d92]" :class="route.path === '/cart' ? 'text-[#0d4d92]' : 'text-black'">
+      <nuxt-link to="/cart" class="flex flex-col items-center justify-center flex-1 relative transition-colors hover:text-[#66001F]" :class="route.path === '/cart' ? 'text-[#66001F]' : 'text-black'">
         <div class="relative">
           <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
           </svg>
-          <span v-if="cartCount > 0" class="absolute -top-1.5 -right-2 bg-[#0d4d92] text-white text-[8px] w-3.5 h-3.5 rounded-full flex items-center justify-center font-bold">{{ cartCount }}</span>
+          <span v-if="cartCount > 0" class="absolute -top-1.5 -right-2 bg-[#66001F] text-white text-[8px] w-3.5 h-3.5 rounded-full flex items-center justify-center font-bold">{{ cartCount }}</span>
         </div>
         <span class="text-[10px] font-normal mt-1 tracking-tight">Cart</span>
       </nuxt-link>
@@ -739,7 +739,7 @@
   });
   const boldNavItems = ['home', 'products', 'categories', 'brands'];
   const navLinkClass = (title) => [
-    'block px-3 lg:px-5 py-3 text-white text-[13px] lg:text-[15px] whitespace-nowrap hover:bg-[#0d3a7a] transition-all duration-300',
+    'block px-3 lg:px-5 py-3 text-white text-[13px] lg:text-[15px] whitespace-nowrap hover:bg-[#52001A] transition-all duration-300',
     'font-medium capitalize-first'
   ];
   const filterLinks = (links) => {
@@ -828,17 +828,17 @@
 <style>
 .custom-scrollbar {
   scrollbar-width: auto;
-  scrollbar-color: #0d4d92 #f1f5f9;
+  scrollbar-color: #66001F #F8F3E2;
 }
 .custom-scrollbar::-webkit-scrollbar {
   width: 8px;
 }
 .custom-scrollbar::-webkit-scrollbar-track {
-  background: #f1f5f9;
+  background: #F8F3E2;
   border-radius: 4px;
 }
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background-color: #0d4d92;
+  background-color: #66001F;
   border-radius: 4px;
 }
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {

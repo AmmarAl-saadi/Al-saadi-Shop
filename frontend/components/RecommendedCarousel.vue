@@ -29,7 +29,7 @@
           <h4 class="text-[11.5px] font-normal text-slate-800 mb-1.5 group-hover:text-blue-600 transition-colors leading-tight">
             {{ item.title }}
           </h4>
-          <p class="text-[13.5px] font-extrabold text-[#0A3D91] whitespace-nowrap mt-auto">
+          <p class="text-[13.5px] font-extrabold text-[#66001F] whitespace-nowrap mt-auto">
             <price-format :price="getProductPrice(item)" />
           </p>
         </div>

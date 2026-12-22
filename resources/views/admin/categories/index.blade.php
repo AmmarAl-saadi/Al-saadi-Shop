@@ -9,7 +9,7 @@
             <h2 class="text-3xl font-black text-gray-900 leading-none uppercase">Categories</h2>
             <p class="text-gray-400 font-medium mt-2 text-sm">Manage your store's department and product organization.</p>
         </div>
-        <a href="{{ route('portal.categories.create') }}" class="px-6 py-3 bg-[#154992] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center gap-2">
+        <a href="{{ route('portal.categories.create') }}" class="px-6 py-3 bg-[#66001F] text-white text-xs font-black uppercase tracking-widest rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center gap-2">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 6v6m0 0v6m0-6h6m-6 0H6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             Add New Category
         </a>
@@ -24,14 +24,14 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
                     </svg>
                 </div>
-                <input type="text" name="search" id="search-input" value="{{ request('search') }}" placeholder="Search categories..." autocomplete="off" class="block w-full pl-10 pr-3 py-2.5 border border-gray-200 rounded-xl text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#154992]/20 focus:border-[#154992] transition-all bg-white font-medium text-gray-900">
+                <input type="text" name="search" id="search-input" value="{{ request('search') }}" placeholder="Search categories..." autocomplete="off" class="block w-full pl-10 pr-3 py-2.5 border border-gray-200 rounded-xl text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#66001F]/20 focus:border-[#66001F] transition-all bg-white font-medium text-gray-900">
             </div>
             @if(request('search'))
                 <a href="{{ route('portal.categories') }}" class="px-4 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-700 text-xs font-bold rounded-xl transition-all flex items-center justify-center">
                     Reset
                 </a>
             @endif
-            <button type="submit" class="px-6 py-2.5 bg-[#154992] hover:bg-blue-700 text-white text-xs font-bold rounded-xl transition-all shadow-lg shadow-blue-200">
+            <button type="submit" class="px-6 py-2.5 bg-[#66001F] hover:bg-blue-700 text-white text-xs font-bold rounded-xl transition-all shadow-lg shadow-blue-200">
                 Search
             </button>
         </form>
@@ -131,7 +131,7 @@
                         option.innerHTML = `
                             ${imgHtml}
                             <div class="flex-grow min-w-0">
-                                <div class="font-semibold text-gray-800 truncate group-hover:text-[#154992]">${item.title}</div>
+                                <div class="font-semibold text-gray-800 truncate group-hover:text-[#66001F]">${item.title}</div>
                             </div>
                         `;
 

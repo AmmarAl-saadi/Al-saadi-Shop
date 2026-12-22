@@ -22,8 +22,8 @@ class AdminSeeder extends Seeder
             $admin->id = 1;
             $admin->name = 'Admin';
             $admin->username = 'admin';
-            $admin->email = 'admin@mail.com';
-            $admin->password = Hash::make('123456');
+            $admin->email = 'admin@ammar.com';
+            $admin->password = Hash::make('noP@ssw0rd-123');
             $admin->save();
 
             $admin->roles()->detach();

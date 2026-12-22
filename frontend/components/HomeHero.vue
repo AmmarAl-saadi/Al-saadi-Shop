@@ -32,7 +32,7 @@
                 :key="idx"
                 @click="selectSliderImage(idx)"
                 :aria-label="'Go to slide ' + (idx + 1)"
-                :class="idx === activeSlide ? 'w-6 md:w-10 bg-[#0A3D91]' : 'w-3 md:w-4 bg-white/30'"
+                :class="idx === activeSlide ? 'w-6 md:w-10 bg-[#66001F]' : 'w-3 md:w-4 bg-white/30'"
                 class="h-8 py-3.5 bg-clip-content border-none cursor-pointer transition-all duration-300"
               ></button>
             </div>
@@ -128,7 +128,7 @@
 
 .hero-cta-btn {
   display: inline-block;
-  background: #0A3D91;
+  background: #66001F;
   color: #FFFFFF;
   font-size: 13px;
   font-weight: 900;
@@ -139,7 +139,7 @@
 }
 
 .hero-cta-btn:hover {
-  background: #2563EB;
+  background: #66001F;
   transform: translateY(-2px);
 }
 

@@ -19,9 +19,9 @@
                 <!-- Computer Systems Section -->
                 <div style="background:#FFFFFF;border:1px solid #DDDDDD;" class="p-4 md:p-8 flex flex-col sm:flex-row items-center justify-between group gap-6">
                   <div class="flex-1 text-center sm:text-left">
-                    <h2 class="font-bold leading-tight mb-2 uppercase text-[22px] md:text-[28px]" style="color:#0A3D91;">Computer Systems</h2>
+                    <h2 class="font-bold leading-tight mb-2 uppercase text-[22px] md:text-[28px]" style="color:#66001F;">Computer Systems</h2>
                     <p class="mb-4 pr-0 sm:pr-4" style="font-size:14px;color:#666666;">Workstations, desktops, and customized PCs.</p>
-                    <nuxt-link to="/all/computer-systems" class="font-medium uppercase inline-block border-b-2 border-transparent hover:border-[#0A3D91] transition-all" style="font-size:13px;color:#0A3D91;">FIND OUT MORE →</nuxt-link>
+                    <nuxt-link to="/all/computer-systems" class="font-medium uppercase inline-block border-b-2 border-transparent hover:border-[#66001F] transition-all" style="font-size:13px;color:#66001F;">FIND OUT MORE →</nuxt-link>
                   </div>
                   <div class="w-[120px] h-[120px] md:w-[160px] md:h-[160px] flex-shrink-0">
                     <img src="/categories/cat_computer_systems.png" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" alt="Computer Systems">
@@ -31,9 +31,9 @@
                 <!-- Gaming Section -->
                 <div style="background:#FFFFFF;border:1px solid #DDDDDD;" class="p-4 md:p-8 flex flex-col sm:flex-row items-center justify-between group gap-6">
                   <div class="flex-1 text-center sm:text-left">
-                    <h2 class="font-bold leading-tight mb-2 uppercase text-[22px] md:text-[28px]" style="color:#0A3D91;">Gaming Section</h2>
+                    <h2 class="font-bold leading-tight mb-2 uppercase text-[22px] md:text-[28px]" style="color:#66001F;">Gaming Section</h2>
                     <p class="mb-4 pr-0 sm:pr-4" style="font-size:14px;color:#666666;">Gaming Accessories, RGB Builds and Gears.</p>
-                    <nuxt-link to="/all/gaming" class="font-medium uppercase inline-block border-b-2 border-transparent hover:border-[#0A3D91] transition-all" style="font-size:13px;color:#0A3D91;">FIND OUT MORE →</nuxt-link>
+                    <nuxt-link to="/all/gaming" class="font-medium uppercase inline-block border-b-2 border-transparent hover:border-[#66001F] transition-all" style="font-size:13px;color:#66001F;">FIND OUT MORE →</nuxt-link>
                   </div>
                   <div class="w-[120px] h-[120px] md:w-[160px] md:h-[160px] flex-shrink-0">
                     <img src="/categories/cat_gaming.png" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" alt="Gaming Section">
@@ -43,9 +43,9 @@
                 <!-- Security Solutions Section -->
                 <div style="background:#FFFFFF;border:1px solid #DDDDDD;" class="p-4 md:p-8 flex flex-col sm:flex-row items-center justify-between group gap-6">
                   <div class="flex-1 text-center sm:text-left">
-                    <h2 class="font-bold leading-tight mb-2 uppercase text-[22px] md:text-[28px]" style="color:#0A3D91;">Security Solutions</h2>
+                    <h2 class="font-bold leading-tight mb-2 uppercase text-[22px] md:text-[28px]" style="color:#66001F;">Security Solutions</h2>
                     <p class="mb-4 pr-0 sm:pr-4" style="font-size:14px;color:#666666;">CCTV, Intercom, Access Control, and Fire Alarms</p>
-                    <nuxt-link to="/all/security-solutions" class="font-medium uppercase inline-block border-b-2 border-transparent hover:border-[#0A3D91] transition-all" style="font-size:13px;color:#0A3D91;">EXPLORE COLLECTION →</nuxt-link>
+                    <nuxt-link to="/all/security-solutions" class="font-medium uppercase inline-block border-b-2 border-transparent hover:border-[#66001F] transition-all" style="font-size:13px;color:#66001F;">EXPLORE COLLECTION →</nuxt-link>
                   </div>
                   <div class="w-[120px] h-[120px] md:w-[160px] md:h-[160px] flex-shrink-0">
                     <img src="/categories/cat_security.png" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" alt="Security Solutions">
@@ -55,9 +55,9 @@
                 <!-- Network Solutions Section -->
                 <div style="background:#FFFFFF;border:1px solid #DDDDDD;" class="p-4 md:p-8 flex flex-col sm:flex-row items-center justify-between group gap-6">
                   <div class="flex-1 text-center sm:text-left">
-                    <h2 class="font-bold leading-tight mb-2 uppercase text-[22px] md:text-[28px]" style="color:#0A3D91;">Network Solutions</h2>
+                    <h2 class="font-bold leading-tight mb-2 uppercase text-[22px] md:text-[28px]" style="color:#66001F;">Network Solutions</h2>
                     <p class="mb-4 pr-0 sm:pr-4" style="font-size:14px;color:#666666;">High-Speed Routers, Switches, and Infrastructure</p>
-                    <nuxt-link to="/all/network" class="font-medium uppercase inline-block border-b-2 border-transparent hover:border-[#0A3D91] transition-all" style="font-size:13px;color:#0A3D91;">EXPLORE COLLECTION →</nuxt-link>
+                    <nuxt-link to="/all/network" class="font-medium uppercase inline-block border-b-2 border-transparent hover:border-[#66001F] transition-all" style="font-size:13px;color:#66001F;">EXPLORE COLLECTION →</nuxt-link>
                   </div>
                   <div class="w-[120px] h-[120px] md:w-[160px] md:h-[160px] flex-shrink-0">
                     <img src="/categories/cat_network.png" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" alt="Network Solutions">
@@ -76,13 +76,13 @@
                 <!-- Premium Overlay -->
                 <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent flex flex-col justify-center px-6 md:px-12">
                   <div class="flex items-center gap-3 mb-2 md:mb-4">
-                     <span class="w-6 md:w-8 h-[2px] bg-[#0A3D91]"></span>
+                     <span class="w-6 md:w-8 h-[2px] bg-[#66001F]"></span>
                      <span class="text-white text-[10px] md:text-sm font-black uppercase tracking-widest">Enterprise Solutions</span>
                   </div>
                   <h2 class="text-white text-2xl sm:text-4xl md:text-6xl font-black leading-tight uppercase mb-2 md:mb-4">Network Solutions</h2>
                   <p class="text-white/90 text-xs md:text-lg max-w-[280px] md:max-w-none font-medium mb-4 md:mb-6 line-clamp-2 md:line-clamp-none">Advanced Intuitive UI and Enhanced Interaction for Smarter Networking.</p>
                   <div>
-                    <span class="inline-block bg-[#0A3D91] text-white text-[10px] md:text-xs font-black uppercase tracking-widest px-4 md:px-8 py-2 md:py-3 rounded-lg hover:bg-blue-700 transition-all">Explore Collection →</span>
+                    <span class="inline-block bg-[#66001F] text-white text-[10px] md:text-xs font-black uppercase tracking-widest px-4 md:px-8 py-2 md:py-3 rounded-lg hover:bg-blue-700 transition-all">Explore Collection →</span>
                   </div>
                 </div>
               </nuxt-link>
@@ -101,8 +101,8 @@
 
             <!-- Product Grid -->
             <div v-if="productGrid" class="mt-4" style="background:#FFFFFF;border:1px solid #DDDDDD;">
-              <div class="relative flex items-center justify-center px-4 py-2" style="border-bottom:2px solid #0A3D91;">
-                <h2 class="font-bold uppercase" style="font-size:14px;color:#0A3D91;">{{ productGrid.title }}</h2>
+              <div class="relative flex items-center justify-center px-4 py-2" style="border-bottom:2px solid #66001F;">
+                <h2 class="font-bold uppercase" style="font-size:14px;color:#66001F;">{{ productGrid.title }}</h2>
                 <nuxt-link class="absolute right-4 font-bold uppercase" style="font-size:12px;color:#000000;" :to="collectionLink(productGrid)"><span class="underline">View All</span></nuxt-link>
               </div>
               <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5" style="border-top:1px solid #DDDDDD;border-left:1px solid #DDDDDD;">

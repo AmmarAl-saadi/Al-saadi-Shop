@@ -19,7 +19,7 @@
             <ajax-button
               id="add-to-cart"
               class="w-100 primary-btn"
-              style="background: #0A3D91 !important; margin: 0 !important;"
+              style="background: #66001F !important; margin: 0 !important;"
               :disabled="disabled"
               type="button"
               :fetching-data="ajaxing"
@@ -222,7 +222,7 @@
   const whatsappUrl = computed(() => {
     const title = product.value?.title || 'Product';
     const message = encodeURIComponent(`Hello DC Tech, I would like to inquire about the price for: "${title}".`);
-    return `https://wa.me/962782683333?text=${message}`;
+    return `https://wa.me/962778265676?text=${message}`;
   });
 
   const {t} = useI18n();
@@ -532,7 +532,7 @@
   transition: background 0.2s;
 }
 .quotation-close:hover {
-  background: #f3f4f6;
+  background: #F8F3E2;
   color: #111;
 }
 

@@ -7,9 +7,9 @@
           v-for="(flashSale, index) in flashSales"
           :key="index"
         >
-          <div class="flex items-center justify-between px-4 py-2" style="border-bottom:2px solid #0A3D91;">
+          <div class="flex items-center justify-between px-4 py-2" style="border-bottom:2px solid #66001F;">
             <div class="flex items-center gap-4">
-              <h2 class="font-bold uppercase" style="font-size:14px;color:#0A3D91;">{{ flashSale.title }}</h2>
+              <h2 class="font-bold uppercase" style="font-size:14px;color:#66001F;">{{ flashSale.title }}</h2>
             </div>
             <NuxtLink
               class="font-bold uppercase ml-4"

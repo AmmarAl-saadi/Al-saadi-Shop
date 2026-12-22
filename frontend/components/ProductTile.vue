@@ -5,7 +5,7 @@
     <!-- Sale Badge -->
     <div v-if="badge || reducedPercent" class="absolute top-3 left-3 z-10">
       <span v-if="badge" class="text-white text-[10px] font-black px-3 py-1.5 inline-block rounded-full shadow-lg shadow-orange-900/20 uppercase tracking-widest leading-none" style="background:#FF6600; border: 1.5px solid rgba(255,255,255,0.2);">{{ badge }}</span>
-      <span v-else-if="reducedPercent" class="text-white text-[10px] font-black px-3 py-1.5 inline-block rounded-full shadow-lg shadow-blue-900/20 uppercase tracking-widest leading-none" style="background:#0A3D91; border: 1.5px solid rgba(255,255,255,0.2);">-{{ reducedPercent }}%</span>
+      <span v-else-if="reducedPercent" class="text-white text-[10px] font-black px-3 py-1.5 inline-block rounded-full shadow-lg shadow-blue-900/20 uppercase tracking-widest leading-none" style="background:#66001F; border: 1.5px solid rgba(255,255,255,0.2);">-{{ reducedPercent }}%</span>
     </div>
 
     <!-- Floating Actions -->
@@ -65,7 +65,7 @@
               <span v-if="prevPrice" class="strike-through" style="font-size:11.5px;color:#999999;text-decoration:line-through !important; line-height: 1.1;">
                 <price-format :price="prevPrice" />
               </span>
-              <span class="font-bold tracking-tight whitespace-nowrap" style="font-size:18.5px; line-height: 1.2; color: #0A3D91;">
+              <span class="font-bold tracking-tight whitespace-nowrap" style="font-size:18.5px; line-height: 1.2; color: #66001F;">
                 <price-format :price="currentPricing" />
               </span>
             </template>
@@ -106,6 +106,6 @@
   const whatsappUrl = computed(() => {
     const title = product.value?.title || 'Product';
     const message = encodeURIComponent(`Hello DC Tech, I would like to inquire about the price for: "${title}".`);
-    return `https://wa.me/962782683333?text=${message}`;
+    return `https://wa.me/962778265676?text=${message}`;
   });
 </script>

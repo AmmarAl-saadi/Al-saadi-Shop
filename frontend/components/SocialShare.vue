@@ -137,7 +137,7 @@
   align-items: center;
   justify-content: center;
   gap: 12px;
-  background: #f1f5f9; /* Slate 100 */
+  background: #F8F3E2; /* Slate 100 */
   color: #0f172a; /* Slate 900 */
   height: 44px;
   border: 1px solid #cbd5e1; /* Slate 300 */
@@ -150,7 +150,7 @@
 }
 
 .copy-link-btn-modern:hover {
-  background: #e2e8f0; /* Slate 200 */
+  background: #E9E0CE; /* Slate 200 */
   border-color: #94a3b8; /* Slate 400 */
 }
 

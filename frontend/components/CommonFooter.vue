@@ -43,18 +43,18 @@
           <!-- Col 5: Company Info -->
           <div>
             <!-- Logo -->
-            <div class="mb-4">
-              <img v-if="!showTextLogo" src="/images/footer.png" class="max-h-16 w-auto mb-2" alt="Ammar Al-Saadi Logo" @error="handleLogoError">
-              <div v-else class="flex flex-col">
-                <div class="text-white font-black text-lg leading-tight italic">DIGITAL CREATIVITY</div>
-                <div class="text-primary-400 font-bold text-[10px] tracking-widest uppercase">TECH SHOP</div>
+            <div class="mb-4 flex items-center gap-3">
+              <img src="/images/ammar-logo.png" class="h-12 w-12 rounded-full object-cover border-2 border-[#FEFCEF]" alt="Al-Saadi Shop">
+              <div class="flex flex-col">
+                <div class="text-white font-extrabold text-lg leading-tight">Al-Saadi Shop</div>
+                <div class="text-[#F5D9E0] font-semibold text-[10px] tracking-widest uppercase">Tech &amp; Security</div>
               </div>
             </div>
             <!-- Address -->
             <div class="space-y-1 text-[12px]" style="color:#FFFFFF !important;">
               <p style="color:#FFFFFF !important; line-height: 1.5;">Gardens, Wasfi Al-Tal St. <br> Building NO. 26</p>
               <div class="mt-2">
-                <a href="tel:0782683333" class="hover:text-white" style="color:#FFFFFF; font-size: 13px;">07 8268 3333</a>
+                <a href="tel:+962778265676" class="hover:text-white" style="color:#FFFFFF; font-size: 13px;">+962 77 826 5676</a>
               </div>
               <div class="mt-2">
                 <a href="mailto:ammar.bzns@outlook.com" class="hover:text-white" style="color:#FFFFFF !important; font-size: 15px;">ammar.bzns@outlook.com</a>
@@ -67,7 +67,7 @@
     </footer>
 
     <!-- BOTTOM BLUE BAR -->
-    <div style="background:#0A3D91;" class="py-2 relative">
+    <div style="background:#66001F;" class="py-2 relative">
       <div class="max-w-[1800px] mx-auto px-4 flex items-center justify-between">
         <p class="text-white text-center text-[12px] flex-grow">
           Copyright &copy; {{ current_year }} {{ site_setting?.copyright_text || 'Ammar Al-Saadi For Computers' }}
@@ -76,7 +76,7 @@
         <button
           @click="scrollToTop"
           class="w-7 h-7 bg-white flex items-center justify-center rounded-full flex-shrink-0 hover:opacity-90 transition-opacity"
-          style="color:#0A3D91;"
+          style="color:#66001F;"
           title="Back to top"
         >
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg>

@@ -5,8 +5,8 @@
     class="area home-section"
   >
 
-    <div class="relative flex items-center justify-center px-4 py-2 mb-4" style="border-bottom:2px solid #0A3D91;">
-      <h2 class="font-bold uppercase" style="font-size:14px;color:#0A3D91;">{{ title }}</h2>
+    <div class="relative flex items-center justify-center px-4 py-2 mb-4" style="border-bottom:2px solid #66001F;">
+      <h2 class="font-bold uppercase" style="font-size:14px;color:#66001F;">{{ title }}</h2>
       <nuxt-link
         class="absolute right-4 font-bold uppercase"
         style="font-size:12px;color:#000000;"

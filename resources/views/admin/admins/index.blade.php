@@ -9,7 +9,7 @@
             <h1 class="text-2xl font-black text-gray-900 uppercase tracking-tight">Admins & Vendors</h1>
             <p class="text-sm text-gray-500 font-medium mt-1">Manage administrative users and their assigned roles.</p>
         </div>
-        <a href="{{ route('portal.admins.create') }}" class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#154992] text-white rounded-xl text-sm font-black uppercase tracking-widest hover:bg-[#103a75] transition-all shadow-sm shadow-blue-200">
+        <a href="{{ route('portal.admins.create') }}" class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#66001F] text-white rounded-xl text-sm font-black uppercase tracking-widest hover:bg-[#103a75] transition-all shadow-sm shadow-blue-200">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             Add New User
         </a>
@@ -31,7 +31,7 @@
                 <tr class="hover:bg-gray-50/50 transition-colors">
                     <td class="px-8 py-5">
                         <div class="flex items-center gap-3">
-                            <div class="w-9 h-9 rounded-full bg-blue-50 flex items-center justify-center text-[#154992] font-black text-xs border border-blue-100">
+                            <div class="w-9 h-9 rounded-full bg-blue-50 flex items-center justify-center text-[#66001F] font-black text-xs border border-blue-100">
                                 {{ strtoupper(substr($admin->name, 0, 1)) }}
                             </div>
                             <span class="font-bold text-gray-900">{{ $admin->name }}</span>
@@ -43,7 +43,7 @@
                     </td>
                     <td class="px-8 py-5">
                         @foreach($admin->roles as $role)
-                        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-blue-50 text-[#154992] border border-blue-100">
+                        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-blue-50 text-[#66001F] border border-blue-100">
                             {{ $role->name }}
                         </span>
                         @endforeach

@@ -3,7 +3,7 @@
     <div class="max-w-[1800px] mx-auto px-4 py-8">
       
       <!-- Page Header -->
-      <div class="mb-8 border-b-2 border-[#0A3D91] pb-4">
+      <div class="mb-8 border-b-2 border-[#66001F] pb-4">
         <h1 class="text-2xl font-black text-slate-900 uppercase tracking-tight">Frequently Asked Questions (FAQ)</h1>
         <p class="text-sm text-slate-500 mt-1">Find quick answers to common queries regarding shipping, warranties, custom PCs, and CCTV integrations.</p>
       </div>
@@ -16,7 +16,7 @@
             class="w-full flex justify-between items-center p-4 bg-slate-50 hover:bg-slate-100 transition-colors text-left"
           >
             <span class="font-semibold text-slate-900 text-sm">{{ item.question }}</span>
-            <span class="text-[#0A3D91] font-bold text-lg select-none ml-4">{{ activeIndex === index ? '−' : '+' }}</span>
+            <span class="text-[#66001F] font-bold text-lg select-none ml-4">{{ activeIndex === index ? '−' : '+' }}</span>
           </button>
           
           <div 

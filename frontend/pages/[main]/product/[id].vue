@@ -118,7 +118,7 @@
                           </template>
                           <template v-else>
                             <h2 class="price-wrapper mb-0" style="display: flex; align-items: baseline; gap: 12px; margin-bottom: 0;">
-                              <span class="price" style="color: #0A3D91 !important; font-size: 32px !important; font-weight: 700 !important;">
+                              <span class="price" style="color: #66001F !important; font-size: 32px !important; font-weight: 700 !important;">
                                 <price-format :price="productPrice"/>
                               </span>
                               <span class="strike-through text-slate-400" v-if="prevPrice" style="font-size: 16px !important; text-decoration: line-through !important; font-weight: 400 !important; color: #94a3b8 !important;">
@@ -1098,7 +1098,7 @@
 .desc-card {
   background: #ffffff;
   border-radius: 12px;
-  border: 1px solid #f1f5f9;
+  border: 1px solid #F8F3E2;
   padding: 24px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
   transition: all 0.3s ease;
@@ -1107,7 +1107,7 @@
 
 .desc-card:hover {
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
-  border-color: #e2e8f0;
+  border-color: #E9E0CE;
 }
 
 .desc-heading {
@@ -1116,7 +1116,7 @@
   color: #0f172a !important;
   margin-bottom: 16px !important;
   padding-bottom: 10px;
-  border-bottom: 2px solid #f1f5f9;
+  border-bottom: 2px solid #F8F3E2;
   position: relative;
   text-transform: capitalize;
 }
@@ -1128,7 +1128,7 @@
   left: 0;
   width: 40px;
   height: 2px;
-  background-color: #0a3d91;
+  background-color: #66001F;
   border-radius: 2px;
 }
 
@@ -1158,15 +1158,15 @@
   align-items: flex-start;
   gap: 10px;
   padding: 10px 14px;
-  background: #f8fafc;
+  background: #FEFCEF;
   border-radius: 8px;
-  border: 1px solid #f1f5f9;
+  border: 1px solid #F8F3E2;
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .desc-list li:hover {
   transform: translateY(-2px);
-  background: #f1f5f9;
+  background: #F8F3E2;
   border-color: #cbd5e1;
 }
 
@@ -1178,7 +1178,7 @@
 
 .list-bullet::before {
   content: '•';
-  color: #0a3d91;
+  color: #66001F;
   font-size: 1.2rem;
   font-weight: bold;
   line-height: 1;
@@ -1224,7 +1224,7 @@
 }
 
 .datasheet-inline-btn:hover:not(:disabled) {
-  background: #f8fafc;
+  background: #FEFCEF;
   border-color: #ccc;
   color: #0f172a;
   transform: translateY(-1px);
